@@ -4688,5 +4688,907 @@
     "answer_say": "five"
    }
   ]
+ },
+ {
+  "theme": "Space: astronauts",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What do spacewalkers wear?",
+    "options": [
+     "A wetsuit",
+     "A raincoat",
+     "A spacesuit"
+    ],
+    "answer": 2,
+    "fact": "A spacewalk means going outside the spacecraft.",
+    "answer_say": "a spacesuit"
+   },
+   {
+    "level": "easy",
+    "q": "How do astronauts feel in orbit?",
+    "options": [
+     "Extra heavy",
+     "Weightless",
+     "Frozen stiff"
+    ],
+    "answer": 1,
+    "fact": "They're actually falling around Earth the whole time.",
+    "answer_say": "weightless"
+   },
+   {
+    "level": "medium",
+    "q": "Who was the first person in space?",
+    "options": [
+     "Yuri Gagarin",
+     "John Glenn",
+     "Buzz Aldrin"
+    ],
+    "answer": 0,
+    "fact": "His 1961 flight circled Earth once.",
+    "answer_say": "Yuri Gagarin"
+   },
+   {
+    "level": "medium",
+    "q": "How long is one space station orbit?",
+    "options": [
+     "About 90 minutes",
+     "About 24 hours",
+     "About one week"
+    ],
+    "answer": 0,
+    "fact": "Its crew sees about 16 sunrises a day.",
+    "answer_say": "about ninety minutes"
+   },
+   {
+    "level": "hard",
+    "q": "In space, your body gets a bit what?",
+    "options": [
+     "Shorter",
+     "Taller",
+     "Wider"
+    ],
+    "answer": 1,
+    "fact": "Spines stretch, adding up to about 2 inches.",
+    "answer_say": "taller"
+   }
+  ]
+ },
+ {
+  "theme": "Human body: skin and nails",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What are fingernails made of?",
+    "options": [
+     "Bone",
+     "Plastic",
+     "Keratin"
+    ],
+    "answer": 2,
+    "fact": "Your hair is made of keratin too.",
+    "answer_say": "keratin"
+   },
+   {
+    "level": "easy",
+    "q": "Why do we sweat?",
+    "options": [
+     "To grow taller",
+     "To cool down",
+     "To see better"
+    ],
+    "answer": 1,
+    "fact": "Sweat cools you as it dries off your skin."
+   },
+   {
+    "level": "medium",
+    "q": "Which nails usually grow faster?",
+    "options": [
+     "Toenails",
+     "Both the same",
+     "Fingernails"
+    ],
+    "answer": 2,
+    "fact": "On average, they grow about twice as fast as toenails.",
+    "answer_say": "fingernails"
+   },
+   {
+    "level": "medium",
+    "q": "Where is your outer skin thickest?",
+    "options": [
+     "Soles of your feet",
+     "Your eyelids",
+     "Your nose"
+    ],
+    "answer": 0,
+    "fact": "Your eyelids have some of your thinnest skin.",
+    "answer_say": "the soles of your feet"
+   },
+   {
+    "level": "hard",
+    "q": "What is your outer skin layer called?",
+    "options": [
+     "Epidermis",
+     "Dermis",
+     "Enamel"
+    ],
+    "answer": 0,
+    "fact": "This layer has no blood vessels of its own.",
+    "answer_say": "the epidermis"
+   }
+  ]
+ },
+ {
+  "theme": "Geography: maps and borders",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What is a round model of Earth called?",
+    "options": [
+     "An atlas",
+     "A compass",
+     "A globe"
+    ],
+    "answer": 2,
+    "fact": "A globe shows Earth's shape better than a flat map.",
+    "answer_say": "a globe"
+   },
+   {
+    "level": "easy",
+    "q": "Which thin country hugs the Andes?",
+    "options": [
+     "Egypt",
+     "Chile",
+     "Poland"
+    ],
+    "answer": 1,
+    "fact": "It sits between the Andes and the Pacific Ocean."
+   },
+   {
+    "level": "medium",
+    "q": "Which flag isn't four-sided?",
+    "options": [
+     "Japan",
+     "Nepal",
+     "Greece"
+    ],
+    "answer": 1,
+    "fact": "Nepal's flag looks like two stacked triangles."
+   },
+   {
+    "level": "medium",
+    "q": "What line splits north from south?",
+    "options": [
+     "The Equator",
+     "The Prime Meridian",
+     "The Arctic Circle"
+    ],
+    "answer": 0,
+    "fact": "Ecuador is the Spanish word for equator.",
+    "answer_say": "the equator"
+   },
+   {
+    "level": "hard",
+    "q": "Which country is inside South Africa?",
+    "options": [
+     "Botswana",
+     "Namibia",
+     "Lesotho"
+    ],
+    "answer": 2,
+    "fact": "All of Lesotho sits more than 4,500 feet up."
+   }
+  ]
+ },
+ {
+  "theme": "Food: breakfast time",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which breakfast food comes from hens?",
+    "options": [
+     "Bacon",
+     "Eggs",
+     "Yogurt"
+    ],
+    "answer": 1,
+    "fact": "A hen's earlobe color often hints at her egg color."
+   },
+   {
+    "level": "easy",
+    "q": "Which tree gives us pancake syrup?",
+    "options": [
+     "Oak",
+     "Pine",
+     "Maple"
+    ],
+    "answer": 2,
+    "fact": "It takes about 40 gallons of sap to make one of syrup.",
+    "answer_say": "the maple tree"
+   },
+   {
+    "level": "medium",
+    "q": "What is a dried plum called?",
+    "options": [
+     "A prune",
+     "A date",
+     "A fig"
+    ],
+    "answer": 0,
+    "fact": "Most prunes come from the European plum.",
+    "answer_say": "a prune"
+   },
+   {
+    "level": "medium",
+    "q": "What makes bread dough rise?",
+    "options": [
+     "Salt",
+     "Cinnamon",
+     "Yeast"
+    ],
+    "answer": 2,
+    "fact": "Yeast is a tiny living fungus.",
+    "answer_say": "yeast"
+   },
+   {
+    "level": "hard",
+    "q": "Vanilla comes from what kind of plant?",
+    "options": [
+     "A tulip",
+     "An orchid",
+     "A rose"
+    ],
+    "answer": 1,
+    "fact": "Many farmed vanilla flowers are pollinated by hand.",
+    "answer_say": "an orchid"
+   }
+  ]
+ },
+ {
+  "theme": "History: famous firsts",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Who built the pyramids at Giza?",
+    "options": [
+     "Ancient Egyptians",
+     "Ancient Romans",
+     "Vikings"
+    ],
+    "answer": 0,
+    "fact": "They were built thousands of years ago.",
+    "answer_say": "the ancient Egyptians"
+   },
+   {
+    "level": "easy",
+    "q": "What flew a sheep into the sky in 1783?",
+    "options": [
+     "A giant kite",
+     "A hot air balloon",
+     "A glider"
+    ],
+    "answer": 1,
+    "fact": "A duck and a rooster rode along too.",
+    "answer_say": "a hot air balloon"
+   },
+   {
+    "level": "medium",
+    "q": "What was the first postage stamp called?",
+    "options": [
+     "Blue Dollar",
+     "Red Nickel",
+     "Penny Black"
+    ],
+    "answer": 2,
+    "fact": "Britain issued it in 1840.",
+    "answer_say": "the Penny Black"
+   },
+   {
+    "level": "medium",
+    "q": "First woman to fly the Atlantic solo?",
+    "options": [
+     "Amelia Earhart",
+     "Bessie Coleman",
+     "Sally Ride"
+    ],
+    "answer": 0,
+    "fact": "She made the famous flight in 1932.",
+    "q_say": "Who was the first woman to fly solo across the Atlantic?"
+   },
+   {
+    "level": "hard",
+    "q": "Who first topped Everest with Hillary?",
+    "options": [
+     "Roald Amundsen",
+     "Neil Armstrong",
+     "Tenzing Norgay"
+    ],
+    "answer": 2,
+    "fact": "They reached the top on May 29, 1953.",
+    "fact_say": "They reached the top on May twenty ninth, nineteen fifty three."
+   }
+  ]
+ },
+ {
+  "theme": "Sports: nets, pins and paddles",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What do you knock down in bowling?",
+    "options": [
+     "Hoops",
+     "Pins",
+     "Wickets"
+    ],
+    "answer": 1,
+    "fact": "Ten pins stand in the shape of a triangle.",
+    "answer_say": "the pins"
+   },
+   {
+    "level": "easy",
+    "q": "In which sport do you spike the ball?",
+    "options": [
+     "Volleyball",
+     "Golf",
+     "Bowling"
+    ],
+    "answer": 0,
+    "fact": "Volleyball was first called mintonette.",
+    "answer_say": "volleyball"
+   },
+   {
+    "level": "medium",
+    "q": "In tennis, what does love mean?",
+    "options": [
+     "A tie",
+     "Zero",
+     "The winner"
+    ],
+    "answer": 1,
+    "fact": "A score of 40 to 40 is called deuce.",
+    "fact_say": "A score of forty to forty is called deuce.",
+    "answer_say": "zero"
+   },
+   {
+    "level": "medium",
+    "q": "Which sport has a 'kitchen' zone?",
+    "options": [
+     "Pickleball",
+     "Squash",
+     "Cricket"
+    ],
+    "answer": 0,
+    "fact": "It was invented in 1965 in Washington state.",
+    "answer_say": "pickleball"
+   },
+   {
+    "level": "hard",
+    "q": "Badminton is named after a what?",
+    "options": [
+     "A French chef",
+     "A river in India",
+     "An English estate"
+    ],
+    "answer": 2,
+    "fact": "It belonged to the Dukes of Beaufort.",
+    "answer_say": "an English estate"
+   }
+  ]
+ },
+ {
+  "theme": "Music: tunes and sounds",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which instrument do you shake?",
+    "options": [
+     "Maraca",
+     "Cello",
+     "Flute"
+    ],
+    "answer": 0,
+    "fact": "Some maracas are made from gourds.",
+    "answer_say": "the maraca"
+   },
+   {
+    "level": "easy",
+    "q": "Which instrument has a bag and pipes?",
+    "options": [
+     "Banjo",
+     "Bagpipes",
+     "Harp"
+    ],
+    "answer": 1,
+    "fact": "The bag holds a supply of air for the player.",
+    "answer_say": "the bagpipes"
+   },
+   {
+    "level": "medium",
+    "q": "Which tune matches Twinkle Twinkle?",
+    "options": [
+     "Jingle Bells",
+     "Happy Birthday",
+     "The ABC song"
+    ],
+    "answer": 2,
+    "fact": "The melody comes from an old French song.",
+    "answer_say": "the ABC song"
+   },
+   {
+    "level": "medium",
+    "q": "How many lines does a music staff have?",
+    "options": [
+     "4",
+     "5",
+     "8"
+    ],
+    "answer": 1,
+    "fact": "The treble clef is also called the G clef."
+   },
+   {
+    "level": "hard",
+    "q": "Which instrument is played untouched?",
+    "options": [
+     "Theremin",
+     "Accordion",
+     "Xylophone"
+    ],
+    "answer": 0,
+    "fact": "Players move their hands near two antennas.",
+    "answer_say": "the theremin",
+    "q_say": "Which instrument do you play without touching it?"
+   }
+  ]
+ },
+ {
+  "theme": "Movies: animated favorites",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Who is the snowman in Frozen?",
+    "options": [
+     "Sven",
+     "Kristoff",
+     "Olaf"
+    ],
+    "answer": 2,
+    "fact": "Sven is the name of the reindeer."
+   },
+   {
+    "level": "easy",
+    "q": "Which Toy Story toy is a space ranger?",
+    "options": [
+     "Woody",
+     "Buzz Lightyear",
+     "Rex"
+    ],
+    "answer": 1,
+    "fact": "He was named after astronaut Buzz Aldrin."
+   },
+   {
+    "level": "medium",
+    "q": "What lifts the house in the movie Up?",
+    "options": [
+     "Balloons",
+     "A rocket",
+     "A giant bird"
+    ],
+    "answer": 0,
+    "fact": "Its big balloon bunch had 10,297 balloons.",
+    "fact_say": "Its big balloon bunch had ten thousand two hundred ninety seven balloons."
+   },
+   {
+    "level": "medium",
+    "q": "Who is the rat chef in Ratatouille?",
+    "options": [
+     "Linguini",
+     "Emile",
+     "Remy"
+    ],
+    "answer": 2,
+    "fact": "Ratatouille is also a French vegetable stew."
+   },
+   {
+    "level": "hard",
+    "q": "First full-length Disney cartoon movie?",
+    "options": [
+     "Bambi",
+     "Dumbo",
+     "Snow White"
+    ],
+    "answer": 2,
+    "fact": "It earned one big Oscar and seven little ones.",
+    "q_say": "What was Disney's first full length cartoon movie?",
+    "answer_say": "Snow White"
+   }
+  ]
+ },
+ {
+  "theme": "Science: amazing water",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Water freezes at what Fahrenheit number?",
+    "options": [
+     "0 degrees",
+     "32 degrees",
+     "100 degrees"
+    ],
+    "answer": 1,
+    "fact": "Salty seawater has to get even colder to freeze.",
+    "q_say": "At how many degrees Fahrenheit does water freeze?",
+    "answer_say": "thirty two degrees"
+   },
+   {
+    "level": "easy",
+    "q": "What is water as a gas called?",
+    "options": [
+     "Water vapor",
+     "Frost",
+     "Slush"
+    ],
+    "answer": 0,
+    "fact": "Boiling turns liquid water into vapor."
+   },
+   {
+    "level": "medium",
+    "q": "Why does ice float in water?",
+    "options": [
+     "Warmer",
+     "Less dense",
+     "Saltier"
+    ],
+    "answer": 1,
+    "fact": "Water grows about 9 percent when it freezes.",
+    "answer_say": "less dense"
+   },
+   {
+    "level": "medium",
+    "q": "What is gas turning to liquid called?",
+    "options": [
+     "Evaporation",
+     "Melting",
+     "Condensation"
+    ],
+    "answer": 2,
+    "fact": "It's why a cold glass gets wet on the outside.",
+    "answer_say": "condensation"
+   },
+   {
+    "level": "hard",
+    "q": "What is solid turning straight to gas?",
+    "options": [
+     "Sublimation",
+     "Filtration",
+     "Condensation"
+    ],
+    "answer": 0,
+    "fact": "Dry ice does this instead of melting.",
+    "answer_say": "sublimation"
+   }
+  ]
+ },
+ {
+  "theme": "Inventions: everyday things",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What closes with tiny metal teeth?",
+    "options": [
+     "A zipper",
+     "A magnet",
+     "A staple"
+    ],
+    "answer": 0,
+    "fact": "B.F. Goodrich boots helped the name zipper stick.",
+    "answer_say": "a zipper",
+    "fact_say": "B F Goodrich boots helped the name zipper stick."
+   },
+   {
+    "level": "easy",
+    "q": "What did Alexander Graham Bell patent?",
+    "options": [
+     "The light bulb",
+     "The camera",
+     "The telephone"
+    ],
+    "answer": 2,
+    "fact": "Bell wanted people to answer by saying ahoy.",
+    "answer_say": "the telephone"
+   },
+   {
+    "level": "medium",
+    "q": "What did Mary Anderson invent?",
+    "options": [
+     "Dishwasher",
+     "Windshield wiper",
+     "Elevator"
+    ],
+    "answer": 1,
+    "fact": "She got her patent in 1903.",
+    "answer_say": "the windshield wiper"
+   },
+   {
+    "level": "medium",
+    "q": "Which was around first?",
+    "options": [
+     "The can opener",
+     "The tin can",
+     "Both at once"
+    ],
+    "answer": 1,
+    "fact": "The first can openers came decades later.",
+    "answer_say": "the tin can"
+   },
+   {
+    "level": "hard",
+    "q": "The Frisbee's name came from a what?",
+    "options": [
+     "Pet dog",
+     "Town in Texas",
+     "Pie company"
+    ],
+    "answer": 2,
+    "fact": "Students tossed empty Frisbie pie tins.",
+    "answer_say": "a pie company"
+   }
+  ]
+ },
+ {
+  "theme": "Ocean: curious creatures",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which sea animal often walks sideways?",
+    "options": [
+     "Crab",
+     "Seal",
+     "Squid"
+    ],
+    "answer": 0,
+    "fact": "Crabs have ten legs, counting their claws.",
+    "answer_say": "the crab"
+   },
+   {
+    "level": "easy",
+    "q": "Which fish puffs up like a ball?",
+    "options": [
+     "Pufferfish",
+     "Salmon",
+     "Swordfish"
+    ],
+    "answer": 0,
+    "fact": "It gulps water to blow itself up.",
+    "answer_say": "the pufferfish"
+   },
+   {
+    "level": "medium",
+    "q": "What do octopuses squirt to escape?",
+    "options": [
+     "Sand",
+     "Ink",
+     "Glue"
+    ],
+    "answer": 1,
+    "fact": "The ink helps them get away from predators.",
+    "answer_say": "ink"
+   },
+   {
+    "level": "medium",
+    "q": "What color is horseshoe crab blood?",
+    "options": [
+     "Green",
+     "Purple",
+     "Blue"
+    ],
+    "answer": 2,
+    "fact": "The copper in its blood helps make it blue."
+   },
+   {
+    "level": "hard",
+    "q": "Sea cucumbers are related to what?",
+    "options": [
+     "Eels",
+     "Starfish",
+     "Seaweed"
+    ],
+    "answer": 1,
+    "fact": "Some shoot out sticky threads to defend themselves.",
+    "answer_say": "starfish"
+   }
+  ]
+ },
+ {
+  "theme": "Animals: down on the farm",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which farm animal gives us most wool?",
+    "options": [
+     "Sheep",
+     "Pig",
+     "Horse"
+    ],
+    "answer": 0,
+    "fact": "One study found sheep can remember 50 sheep faces.",
+    "answer_say": "the sheep"
+   },
+   {
+    "level": "easy",
+    "q": "What do pigs roll in to cool off?",
+    "options": [
+     "Hay",
+     "Leaves",
+     "Mud"
+    ],
+    "answer": 2,
+    "fact": "Pigs have very few working sweat glands.",
+    "answer_say": "mud"
+   },
+   {
+    "level": "medium",
+    "q": "What is a male duck called?",
+    "options": [
+     "Drake",
+     "Gander",
+     "Rooster"
+    ],
+    "answer": 0,
+    "fact": "In mallards, only the female makes the classic quack.",
+    "answer_say": "a drake"
+   },
+   {
+    "level": "medium",
+    "q": "How many parts is a cow's stomach?",
+    "options": [
+     "2",
+     "7",
+     "4"
+    ],
+    "answer": 2,
+    "fact": "One of the parts is called the rumen.",
+    "q_say": "How many parts does a cow's stomach have?"
+   },
+   {
+    "level": "hard",
+    "q": "What shape are a goat's pupils?",
+    "options": [
+     "Stars",
+     "Rectangles",
+     "Triangles"
+    ],
+    "answer": 1,
+    "fact": "Eyes on the sides of its head help it see widely.",
+    "answer_say": "rectangles"
+   }
+  ]
+ },
+ {
+  "theme": "Words and language: signs and sayings",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which language says gracias for thanks?",
+    "options": [
+     "German",
+     "Spanish",
+     "Japanese"
+    ],
+    "answer": 1,
+    "fact": "A common reply is de nada."
+   },
+   {
+    "level": "easy",
+    "q": "Words that mean the same are called?",
+    "options": [
+     "Synonyms",
+     "Rhymes",
+     "Vowels"
+    ],
+    "answer": 0,
+    "fact": "Big and large are a pair of synonyms.",
+    "answer_say": "synonyms"
+   },
+   {
+    "level": "medium",
+    "q": "What is the & symbol called?",
+    "options": [
+     "Asterisk",
+     "Apostrophe",
+     "Ampersand"
+    ],
+    "answer": 2,
+    "fact": "It grew from joining the letters in et, Latin for and.",
+    "q_say": "What is the and symbol called?",
+    "answer_say": "an ampersand",
+    "fact_say": "It grew from joining the letters in et, the Latin word for and."
+   },
+   {
+    "level": "medium",
+    "q": "A word made from first letters is?",
+    "options": [
+     "Adverb",
+     "Acronym",
+     "Anagram"
+    ],
+    "answer": 1,
+    "fact": "NASA is a famous example.",
+    "answer_say": "an acronym"
+   },
+   {
+    "level": "hard",
+    "q": "What is a fancy name for the # symbol?",
+    "options": [
+     "Octothorpe",
+     "Tilde",
+     "Umlaut"
+    ],
+    "answer": 0,
+    "fact": "It's also called the pound sign or hash.",
+    "q_say": "What is a fancy name for the hashtag symbol?",
+    "answer_say": "the octothorpe"
+   }
+  ]
+ },
+ {
+  "theme": "US states: nicknames",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which is the Lone Star State?",
+    "options": [
+     "Nevada",
+     "Georgia",
+     "Texas"
+    ],
+    "answer": 2,
+    "fact": "The Texas flag has a single star."
+   },
+   {
+    "level": "easy",
+    "q": "Which state grows the most potatoes?",
+    "options": [
+     "Iowa",
+     "Idaho",
+     "Kansas"
+    ],
+    "answer": 1,
+    "fact": "Idaho grows billions of pounds of them a year."
+   },
+   {
+    "level": "medium",
+    "q": "Which is the Empire State?",
+    "options": [
+     "New York",
+     "Virginia",
+     "Illinois"
+    ],
+    "answer": 0,
+    "fact": "New York City is nicknamed the Big Apple."
+   },
+   {
+    "level": "medium",
+    "q": "The Land of 10,000 Lakes is which state?",
+    "options": [
+     "Michigan",
+     "Wisconsin",
+     "Minnesota"
+    ],
+    "answer": 2,
+    "fact": "It actually has more than 11,000 lakes.",
+    "answer_say": "Minnesota"
+   },
+   {
+    "level": "hard",
+    "q": "Which is the Beehive State?",
+    "options": [
+     "Utah",
+     "Vermont",
+     "Montana"
+    ],
+    "answer": 0,
+    "fact": "The beehive stands for hard work."
+   }
+  ]
  }
 ]
