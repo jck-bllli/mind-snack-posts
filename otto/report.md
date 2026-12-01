@@ -1,15 +1,15 @@
 # Otto: styles ranked by attention
 
-56 posts, account median 943 views. Outlier = views / median.
+65 posts, account median 648 views. Outlier = views / median.
 
 | Style | Posts | Median views | Avg outlier | Eng. rate | Shares | Saves |
 |---|---|---|---|---|---|---|
-| untagged | 56 | 943 | 0.85x | 2.5% | 70 | 91 |
+| untagged | 65 | 648 | 1.16x | 2.5% | 76 | 99 |
 
 ## Top outlier posts
 
-- 1.57x, 1483 views, style untagged: https://www.instagram.com/reel/DfYDT9BkWLj/
-- 1.45x, 1363 views, style untagged: https://www.instagram.com/reel/DfQfUx5AC5I/
-- 1.44x, 1357 views, style untagged: https://www.instagram.com/reel/DgCRTXHAf0I/
-- 1.41x, 1329 views, style untagged: https://www.instagram.com/reel/DgBN8TZCAa-/
-- 1.4x, 1319 views, style untagged: https://www.instagram.com/reel/Dfakz_PjRd7/
+- 2.29x, 1484 views, style untagged: https://www.instagram.com/reel/DfYDT9BkWLj/
+- 2.1x, 1364 views, style untagged: https://www.instagram.com/reel/DfQfUx5AC5I/
+- 2.1x, 1364 views, style untagged: https://www.instagram.com/reel/DgCRTXHAf0I/
+- 2.06x, 1334 views, style untagged: https://www.instagram.com/reel/DgBN8TZCAa-/
+- 2.04x, 1319 views, style untagged: https://www.instagram.com/reel/Dfakz_PjRd7/
