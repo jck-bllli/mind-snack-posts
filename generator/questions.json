@@ -5590,5 +5590,863 @@
     "fact": "The beehive stands for hard work."
    }
   ]
+ },
+ {
+  "theme": "Animals: big cats and bears",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "A group of lions is called a what?",
+    "options": [
+     "Pack",
+     "Pride",
+     "Herd"
+    ],
+    "answer": 1,
+    "fact": "Lionesses do most of the hunting."
+   },
+   {
+    "level": "easy",
+    "q": "What do giant pandas mostly eat?",
+    "options": [
+     "Fish",
+     "Bamboo",
+     "Berries"
+    ],
+    "answer": 1,
+    "fact": "They can chew for up to 14 hours a day."
+   },
+   {
+    "level": "medium",
+    "q": "Which big cat cannot roar?",
+    "options": [
+     "Lion",
+     "Jaguar",
+     "Cheetah"
+    ],
+    "answer": 2,
+    "fact": "Cheetahs chirp and purr instead."
+   },
+   {
+    "level": "medium",
+    "q": "Which big cat is a strong swimmer?",
+    "options": [
+     "Lion",
+     "Cheetah",
+     "Tiger"
+    ],
+    "answer": 2,
+    "fact": "Tigers cool off in rivers and lakes.",
+    "answer_say": "the tiger"
+   },
+   {
+    "level": "hard",
+    "q": "Whose roar can carry five miles?",
+    "options": [
+     "Leopard",
+     "Lion",
+     "Jaguar"
+    ],
+    "answer": 1,
+    "fact": "Lions roar to warn rivals far away.",
+    "answer_say": "the lion"
+   }
+  ]
+ },
+ {
+  "theme": "Space: the Sun and comets",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What is a comet mostly made of?",
+    "options": [
+     "Ice and dust",
+     "Gold",
+     "Fire"
+    ],
+    "answer": 0,
+    "fact": "Scientists call them dirty snowballs.",
+    "answer_say": "ice and dust"
+   },
+   {
+    "level": "easy",
+    "q": "What do comets orbit?",
+    "options": [
+     "Earth",
+     "The Sun",
+     "The Moon"
+    ],
+    "answer": 1,
+    "fact": "Some take thousands of years to return.",
+    "answer_say": "the Sun"
+   },
+   {
+    "level": "medium",
+    "q": "What is the Sun mostly made of?",
+    "options": [
+     "Rock",
+     "Hydrogen",
+     "Lava"
+    ],
+    "answer": 1,
+    "fact": "It turns hydrogen into helium for power."
+   },
+   {
+    "level": "medium",
+    "q": "Which way does a comet's tail point?",
+    "options": [
+     "Toward the Sun",
+     "Away from the Sun",
+     "Straight down"
+    ],
+    "answer": 1,
+    "fact": "Solar wind blows the tail outward."
+   },
+   {
+    "level": "hard",
+    "q": "Which comet returns every 76 years?",
+    "options": [
+     "Hale-Bopp",
+     "Neowise",
+     "Halley's Comet"
+    ],
+    "answer": 2,
+    "fact": "It will next appear in 2061."
+   }
+  ]
+ },
+ {
+  "theme": "Food: pizza and pasta",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which pasta looks like a bow tie?",
+    "options": [
+     "Penne",
+     "Farfalle",
+     "Ziti"
+    ],
+    "answer": 1,
+    "fact": "Farfalle means butterflies in Italian."
+   },
+   {
+    "level": "easy",
+    "q": "Which cheese is classic on pizza?",
+    "options": [
+     "Mozzarella",
+     "Swiss",
+     "Blue cheese"
+    ],
+    "answer": 0,
+    "fact": "It was first made from buffalo milk."
+   },
+   {
+    "level": "medium",
+    "q": "Vermicelli means little what?",
+    "options": [
+     "Ribbons",
+     "Worms",
+     "Shells"
+    ],
+    "answer": 1,
+    "fact": "Spaghetti means little strings."
+   },
+   {
+    "level": "medium",
+    "q": "What makes pizza dough rise?",
+    "options": [
+     "Salt",
+     "Oil",
+     "Yeast"
+    ],
+    "answer": 2,
+    "fact": "Yeast makes tiny gas bubbles in the dough."
+   },
+   {
+    "level": "hard",
+    "q": "Orecchiette means little what?",
+    "options": [
+     "Hats",
+     "Ears",
+     "Shells"
+    ],
+    "answer": 1,
+    "fact": "It comes from Puglia in southern Italy."
+   }
+  ]
+ },
+ {
+  "theme": "Sports: track and field",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What do relay runners pass along?",
+    "options": [
+     "A ball",
+     "A baton",
+     "A flag"
+    ],
+    "answer": 1,
+    "fact": "Each relay team usually has four runners.",
+    "answer_say": "a baton"
+   },
+   {
+    "level": "easy",
+    "q": "Which event uses a long pole?",
+    "options": [
+     "Shot put",
+     "Long jump",
+     "Pole vault"
+    ],
+    "answer": 2,
+    "fact": "Vaulters now clear over 20 feet."
+   },
+   {
+    "level": "medium",
+    "q": "How many hurdles in a 110 meter race?",
+    "options": [
+     "8",
+     "10",
+     "12"
+    ],
+    "answer": 1,
+    "fact": "Hurdles stand about three and a half feet tall."
+   },
+   {
+    "level": "medium",
+    "q": "Usain Bolt's pose copies a what?",
+    "options": [
+     "Arrow",
+     "Airplane",
+     "Lightning bolt"
+    ],
+    "answer": 2,
+    "fact": "He ran 100 meters in 9.58 seconds.",
+    "answer_say": "a lightning bolt"
+   },
+   {
+    "level": "hard",
+    "q": "How many events in a heptathlon?",
+    "options": [
+     "Five",
+     "Seven",
+     "Nine"
+    ],
+    "answer": 1,
+    "fact": "Athletes compete over two days."
+   }
+  ]
+ },
+ {
+  "theme": "Dinosaurs: armor and crests",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which dino had a club on its tail?",
+    "options": [
+     "Diplodocus",
+     "Stegosaurus",
+     "Ankylosaurus"
+    ],
+    "answer": 2,
+    "fact": "Its back was covered in bony armor."
+   },
+   {
+    "level": "easy",
+    "q": "Which dino was a meat eater?",
+    "options": [
+     "Triceratops",
+     "Allosaurus",
+     "Diplodocus"
+    ],
+    "answer": 1,
+    "fact": "Allosaurus means different lizard."
+   },
+   {
+    "level": "medium",
+    "q": "Which dino had a long hollow crest?",
+    "options": [
+     "Iguanodon",
+     "Parasaurolophus",
+     "Compsognathus"
+    ],
+    "answer": 1,
+    "fact": "The crest may have honked like a trombone."
+   },
+   {
+    "level": "medium",
+    "q": "Which dino had a thick dome skull?",
+    "options": [
+     "Gallimimus",
+     "Brachiosaurus",
+     "Pachycephalosaurus"
+    ],
+    "answer": 2,
+    "fact": "Its name means thick headed lizard."
+   },
+   {
+    "level": "hard",
+    "q": "Which was the first dinosaur named?",
+    "options": [
+     "Iguanodon",
+     "Triceratops",
+     "Megalosaurus"
+    ],
+    "answer": 2,
+    "fact": "It was named in 1824, before the word dinosaur."
+   }
+  ]
+ },
+ {
+  "theme": "Human body: heart and lungs",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "How many lungs do you have?",
+    "options": [
+     "One",
+     "Two",
+     "Three"
+    ],
+    "answer": 1,
+    "fact": "The left one is a bit smaller."
+   },
+   {
+    "level": "easy",
+    "q": "Is blood in your veins ever blue?",
+    "options": [
+     "Yes, sometimes",
+     "No, always red",
+     "Only at night"
+    ],
+    "answer": 1,
+    "fact": "Veins only look blue through your skin.",
+    "answer_say": "always red"
+   },
+   {
+    "level": "medium",
+    "q": "How many chambers does your heart have?",
+    "options": [
+     "Two",
+     "Four",
+     "Six"
+    ],
+    "answer": 1,
+    "fact": "Most fish hearts have just two."
+   },
+   {
+    "level": "medium",
+    "q": "What is your body's biggest artery?",
+    "options": [
+     "Carotid",
+     "Femoral",
+     "Aorta"
+    ],
+    "answer": 2,
+    "fact": "It is about as wide as a garden hose.",
+    "answer_say": "the aorta"
+   },
+   {
+    "level": "hard",
+    "q": "What makes the lub dub heartbeat sound?",
+    "options": [
+     "Valves closing",
+     "Blood splashing",
+     "Muscles stretching"
+    ],
+    "answer": 0,
+    "fact": "Heart valves snap shut to stop backflow."
+   }
+  ]
+ },
+ {
+  "theme": "Technology: robots",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which planet has robot rovers?",
+    "options": [
+     "Venus",
+     "Mars",
+     "Saturn"
+    ],
+    "answer": 1,
+    "fact": "Rovers drive on Mars with no one aboard."
+   },
+   {
+    "level": "easy",
+    "q": "Sony made which robot dog?",
+    "options": [
+     "Roomba",
+     "Aibo",
+     "Spot"
+    ],
+    "answer": 1,
+    "fact": "The first Aibo came out in 1999.",
+    "answer_say": "Eye bo"
+   },
+   {
+    "level": "medium",
+    "q": "Which carmaker hired the first robot?",
+    "options": [
+     "Toyota",
+     "General Motors",
+     "Ford"
+    ],
+    "answer": 1,
+    "fact": "Unimate lifted hot metal parts in 1961."
+   },
+   {
+    "level": "medium",
+    "q": "Who wrote the Three Laws of Robotics?",
+    "options": [
+     "Jules Verne",
+     "Isaac Asimov",
+     "Arthur Clarke"
+    ],
+    "answer": 1,
+    "fact": "He first listed them in a 1942 story."
+   },
+   {
+    "level": "hard",
+    "q": "Who built the shuttle's robot arm?",
+    "options": [
+     "Japan",
+     "Canada",
+     "Germany"
+    ],
+    "answer": 1,
+    "fact": "Canadarm flew on the shuttle for 30 years.",
+    "fact_say": "The Canadarm flew on the space shuttle for thirty years."
+   }
+  ]
+ },
+ {
+  "theme": "Weather: rain, fog and snow",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which color is on top of a rainbow?",
+    "options": [
+     "Violet",
+     "Red",
+     "Blue"
+    ],
+    "answer": 1,
+    "fact": "Red bends the least, so it sits outside."
+   },
+   {
+    "level": "easy",
+    "q": "What is fog?",
+    "options": [
+     "Frozen rain",
+     "A cloud near the ground",
+     "Hot wind"
+    ],
+    "answer": 1,
+    "fact": "Ships use foghorns to warn others.",
+    "answer_say": "a cloud near the ground"
+   },
+   {
+    "level": "medium",
+    "q": "Which falls faster?",
+    "options": [
+     "Snowflakes",
+     "Raindrops",
+     "Same speed"
+    ],
+    "answer": 1,
+    "fact": "Snowflakes drift down a few miles per hour."
+   },
+   {
+    "level": "medium",
+    "q": "Ten inches of snow melts to about what?",
+    "options": [
+     "Ten inches",
+     "One inch",
+     "Five inches"
+    ],
+    "answer": 1,
+    "fact": "Fluffy snow is mostly air, not water.",
+    "q_say": "Ten inches of snow melts into about how much water?",
+    "answer_say": "One inch of water"
+   },
+   {
+    "level": "hard",
+    "q": "What shape is a big falling raindrop?",
+    "options": [
+     "A teardrop",
+     "A hamburger bun",
+     "A pointy cone"
+    ],
+    "answer": 1,
+    "fact": "Raindrops are not really teardrop shaped.",
+    "answer_say": "like a hamburger bun"
+   }
+  ]
+ },
+ {
+  "theme": "Music: around the world",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Reggae music comes from which country?",
+    "options": [
+     "Brazil",
+     "Jamaica",
+     "Spain"
+    ],
+    "answer": 1,
+    "fact": "Bob Marley took it around the world."
+   },
+   {
+    "level": "easy",
+    "q": "Flamenco music is from which country?",
+    "options": [
+     "Spain",
+     "Italy",
+     "Greece"
+    ],
+    "answer": 0,
+    "fact": "It mixes singing, guitar and dance."
+   },
+   {
+    "level": "medium",
+    "q": "Where did jazz begin?",
+    "options": [
+     "Chicago",
+     "Boston",
+     "New Orleans"
+    ],
+    "answer": 2,
+    "fact": "It grew from blues and ragtime."
+   },
+   {
+    "level": "medium",
+    "q": "The didgeridoo is from which country?",
+    "options": [
+     "Peru",
+     "Australia",
+     "India"
+    ],
+    "answer": 1,
+    "fact": "Termites often hollow out the wood."
+   },
+   {
+    "level": "hard",
+    "q": "Steel drums began in which country?",
+    "options": [
+     "Cuba",
+     "Jamaica",
+     "Trinidad"
+    ],
+    "answer": 2,
+    "fact": "Many are made from old oil barrels.",
+    "answer_say": "Trinidad and Tobago"
+   }
+  ]
+ },
+ {
+  "theme": "Inventions: toys and games",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which toy is built from plastic bricks?",
+    "options": [
+     "Slinky",
+     "Lego",
+     "Yo-yo"
+    ],
+    "answer": 1,
+    "fact": "Lego comes from Danish words for play well."
+   },
+   {
+    "level": "easy",
+    "q": "Which toy goes up and down a string?",
+    "options": [
+     "Kite",
+     "Top",
+     "Yo-yo"
+    ],
+    "answer": 2,
+    "fact": "Ancient Greek art shows yo-yos.",
+    "answer_say": "the yo-yo"
+   },
+   {
+    "level": "medium",
+    "q": "Which game has a Go to Jail space?",
+    "options": [
+     "Chess",
+     "Monopoly",
+     "Clue"
+    ],
+    "answer": 1,
+    "fact": "Its roots go back to a game from 1904."
+   },
+   {
+    "level": "medium",
+    "q": "Chess is played on how many squares?",
+    "options": [
+     "81",
+     "64",
+     "100"
+    ],
+    "answer": 1,
+    "fact": "It began in India about 1,500 years ago."
+   },
+   {
+    "level": "hard",
+    "q": "Rubik's Cube comes from which country?",
+    "options": [
+     "Poland",
+     "Austria",
+     "Hungary"
+    ],
+    "answer": 2,
+    "fact": "Rubik built the first one in 1974."
+   }
+  ]
+ },
+ {
+  "theme": "Ocean: sharks",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What do sharks use to breathe?",
+    "options": [
+     "Lungs",
+     "Gills",
+     "Skin"
+    ],
+    "answer": 1,
+    "fact": "Some sharks must keep swimming to breathe."
+   },
+   {
+    "level": "easy",
+    "q": "Which shark has a hammer shaped head?",
+    "options": [
+     "Mako",
+     "Tiger shark",
+     "Hammerhead"
+    ],
+    "answer": 2,
+    "fact": "The wide head helps it find hidden prey."
+   },
+   {
+    "level": "medium",
+    "q": "What is a shark skeleton made of?",
+    "options": [
+     "Bone",
+     "Cartilage",
+     "Coral"
+    ],
+    "answer": 1,
+    "fact": "It is the same stuff as your ears."
+   },
+   {
+    "level": "medium",
+    "q": "Shark skin feels like what?",
+    "options": [
+     "Velvet",
+     "Jelly",
+     "Sandpaper"
+    ],
+    "answer": 2,
+    "fact": "It is covered in tiny tooth like scales."
+   },
+   {
+    "level": "hard",
+    "q": "How many teeth may a shark use in life?",
+    "options": [
+     "300",
+     "3,000",
+     "30,000"
+    ],
+    "answer": 2,
+    "fact": "Lost teeth are replaced again and again."
+   }
+  ]
+ },
+ {
+  "theme": "World records: biggest and smallest",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which is the smallest country?",
+    "options": [
+     "Monaco",
+     "Vatican City",
+     "Malta"
+    ],
+    "answer": 1,
+    "fact": "It sits entirely inside the city of Rome."
+   },
+   {
+    "level": "easy",
+    "q": "Which land animal is the heaviest?",
+    "options": [
+     "Rhino",
+     "Hippo",
+     "African elephant"
+    ],
+    "answer": 2,
+    "fact": "It can weigh as much as six tons."
+   },
+   {
+    "level": "medium",
+    "q": "Which planet is the smallest?",
+    "options": [
+     "Mars",
+     "Mercury",
+     "Venus"
+    ],
+    "answer": 1,
+    "fact": "It is only a bit bigger than our Moon."
+   },
+   {
+    "level": "medium",
+    "q": "Which is the largest rodent?",
+    "options": [
+     "Beaver",
+     "Capybara",
+     "Porcupine"
+    ],
+    "answer": 1,
+    "fact": "Capybaras love to soak in water."
+   },
+   {
+    "level": "hard",
+    "q": "Which is the smallest ocean?",
+    "options": [
+     "Indian",
+     "Southern",
+     "Arctic"
+    ],
+    "answer": 2,
+    "fact": "It is also the shallowest ocean.",
+    "answer_say": "the Arctic"
+   }
+  ]
+ },
+ {
+  "theme": "Geography: deserts and islands",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which country joins Mongolia in the Gobi?",
+    "options": [
+     "Egypt",
+     "China",
+     "Peru"
+    ],
+    "answer": 1,
+    "fact": "Dinosaur eggs were first found there."
+   },
+   {
+    "level": "easy",
+    "q": "The Hawaiian Islands were made by what?",
+    "options": [
+     "Glaciers",
+     "Earthquakes",
+     "Volcanoes"
+    ],
+    "answer": 2,
+    "fact": "Some of its volcanoes are still active."
+   },
+   {
+    "level": "medium",
+    "q": "Which South American desert is super dry?",
+    "options": [
+     "Mojave",
+     "Atacama",
+     "Thar"
+    ],
+    "answer": 1,
+    "fact": "Some parts get almost no rain for years."
+   },
+   {
+    "level": "medium",
+    "q": "Which sea touches no land at all?",
+    "options": [
+     "Red Sea",
+     "Sargasso Sea",
+     "Dead Sea"
+    ],
+    "answer": 1,
+    "fact": "Floating seaweed fills its surface."
+   },
+   {
+    "level": "hard",
+    "q": "Which desert has the Skeleton Coast?",
+    "options": [
+     "Kalahari",
+     "Namib",
+     "Sahara"
+    ],
+    "answer": 1,
+    "fact": "Namib means vast place.",
+    "fact_say": "Namib means vast place in the Nama language."
+   }
+  ]
+ },
+ {
+  "theme": "Art: all about color",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Red plus yellow makes which color?",
+    "options": [
+     "Green",
+     "Orange",
+     "Purple"
+    ],
+    "answer": 1,
+    "fact": "The fruit was named before the color."
+   },
+   {
+    "level": "easy",
+    "q": "A picture of a person is called a what?",
+    "options": [
+     "Mural",
+     "Landscape",
+     "Portrait"
+    ],
+    "answer": 2,
+    "fact": "A selfie is a portrait you take yourself."
+   },
+   {
+    "level": "medium",
+    "q": "Which art style uses tiny dots of color?",
+    "options": [
+     "Cubism",
+     "Pointillism",
+     "Graffiti"
+    ],
+    "answer": 1,
+    "fact": "Georges Seurat helped invent it."
+   },
+   {
+    "level": "medium",
+    "q": "Which painter had a famous Blue Period?",
+    "options": [
+     "Monet",
+     "Picasso",
+     "Dali"
+    ],
+    "answer": 1,
+    "fact": "Later he painted in warm pink tones."
+   },
+   {
+    "level": "hard",
+    "q": "Mixing all colors of light makes what?",
+    "options": [
+     "Black",
+     "White",
+     "Gray"
+    ],
+    "answer": 1,
+    "fact": "Mixed paints get darker, not brighter."
+   }
+  ]
  }
 ]
