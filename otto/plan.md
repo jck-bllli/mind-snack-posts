@@ -1,16 +1,16 @@
-# Otto plan, week of 2026-11-30 (@mindsnackhere)
+# Otto plan, week of 2026-12-07 (@mindsnackhere)
 
-Source: otto/report.md (56 posts, median 943 views). No otto/outliers.md, so no competitor input this week.
+Source: otto/report.md (65 posts, median 648 views). No otto/outliers.md, so no competitor input this week.
 
 ## (a) What won
-- No winner can be named. All 56 posts are "untagged", so styles still cannot be compared.
-- Baseline: median 943 views, 2.5% engagement, 70 shares, 91 saves. Best post 1.57x median.
-- Median views fell from 1185 last week (40 posts) to 943. Flat to slightly down, not explained by style.
+- No winner can be named. All 65 posts are still "untagged", so styles cannot be compared.
+- Baseline: median 648 views, 2.5% engagement, 76 shares, 99 saves. Best post 2.29x median.
+- Median views fell again: 1185, then 943, now 648. Not explained by style. Worth checking posting times and hooks.
 - Sample per real style is 0. Too small to trust anything.
 
 ## (b) Next week's mix
 - Rotate native, editorial and split evenly (about a third each) until each has 3+ tagged posts.
-- Every queued item must carry a "style" key. Untagged posts add nothing.
+- Every queued item must carry a "style" key. Tagging has not shipped yet, so this is the top fix.
 - Pair the same question in two styles on the same day where possible (am native, pm editorial).
 - Once a style reaches 3+ posts, move to about 60% best style, 40% the rest.
 
