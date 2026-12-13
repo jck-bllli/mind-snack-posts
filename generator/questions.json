@@ -6448,5 +6448,881 @@
     "fact": "Mixed paints get darker, not brighter."
    }
   ]
+ },
+ {
+  "theme": "Animals: odd bodies",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which animal has black and white stripes?",
+    "options": [
+     "Panda",
+     "Zebra",
+     "Skunk"
+    ],
+    "answer": 1,
+    "fact": "No two zebras have the same stripe pattern.",
+    "answer_say": "a zebra"
+   },
+   {
+    "level": "easy",
+    "q": "Which animal is famous for its hump?",
+    "options": [
+     "Llama",
+     "Donkey",
+     "Camel"
+    ],
+    "answer": 2,
+    "fact": "A camel's hump stores fat, not water.",
+    "answer_say": "the camel"
+   },
+   {
+    "level": "medium",
+    "q": "What color is a giraffe's tongue?",
+    "options": [
+     "Purple-black",
+     "Bright green",
+     "Snow white"
+    ],
+    "answer": 0,
+    "fact": "The dark color may help protect it from sunburn.",
+    "answer_say": "purplish black"
+   },
+   {
+    "level": "medium",
+    "q": "What color is a hippo's \"sweat\"?",
+    "options": [
+     "Blue",
+     "Red",
+     "Yellow"
+    ],
+    "answer": 1,
+    "fact": "The oily red liquid works like a natural sunscreen."
+   },
+   {
+    "level": "hard",
+    "q": "What shape is wombat poop?",
+    "options": [
+     "Spirals",
+     "Stars",
+     "Cubes"
+    ],
+    "answer": 2,
+    "fact": "Wombats use the little cubes to mark their territory."
+   }
+  ]
+ },
+ {
+  "theme": "Space: telescopes and planets",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What helps you see faraway stars?",
+    "options": [
+     "Telescope",
+     "Microscope",
+     "Stethoscope"
+    ],
+    "answer": 0,
+    "fact": "Galileo used one to spot four moons of Jupiter.",
+    "answer_say": "a telescope"
+   },
+   {
+    "level": "easy",
+    "q": "Which planet is famous for its rings?",
+    "options": [
+     "Mars",
+     "Venus",
+     "Saturn"
+    ],
+    "answer": 2,
+    "fact": "Saturn's rings are mostly chunks of water ice."
+   },
+   {
+    "level": "medium",
+    "q": "What is Jupiter's Great Red Spot?",
+    "options": [
+     "A volcano",
+     "A giant storm",
+     "A red ocean"
+    ],
+    "answer": 1,
+    "fact": "This huge storm is wider than planet Earth.",
+    "answer_say": "a giant storm"
+   },
+   {
+    "level": "medium",
+    "q": "Which space telescope launched in 1990?",
+    "options": [
+     "Hubble",
+     "James Webb",
+     "Kepler"
+    ],
+    "answer": 0,
+    "fact": "Astronauts fixed its blurry view in 1993.",
+    "answer_say": "the Hubble telescope"
+   },
+   {
+    "level": "hard",
+    "q": "Which probe first flew past Pluto?",
+    "options": [
+     "Voyager 2",
+     "Cassini",
+     "New Horizons"
+    ],
+    "answer": 2,
+    "fact": "It revealed a giant heart-shaped plain on Pluto."
+   }
+  ]
+ },
+ {
+  "theme": "Food: cheese and dairy",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which farm animal gives most of our milk?",
+    "options": [
+     "Cow",
+     "Goat",
+     "Sheep"
+    ],
+    "answer": 0,
+    "fact": "People also drink milk from camels and buffalo.",
+    "answer_say": "the cow"
+   },
+   {
+    "level": "easy",
+    "q": "What is churned to make butter?",
+    "options": [
+     "Egg whites",
+     "Cream",
+     "Olive oil"
+    ],
+    "answer": 1,
+    "fact": "The liquid left over is called buttermilk."
+   },
+   {
+    "level": "medium",
+    "q": "Which cheese is famous for its holes?",
+    "options": [
+     "Swiss",
+     "Cheddar",
+     "Parmesan"
+    ],
+    "answer": 0,
+    "fact": "Gas bubbles made by bacteria form the holes.",
+    "answer_say": "Swiss cheese"
+   },
+   {
+    "level": "medium",
+    "q": "Feta cheese comes from which country?",
+    "options": [
+     "France",
+     "Greece",
+     "Mexico"
+    ],
+    "answer": 1,
+    "fact": "Feta is made mostly from sheep's milk."
+   },
+   {
+    "level": "hard",
+    "q": "Classic Italian buffalo mozzarella is from?",
+    "options": [
+     "Bison",
+     "Yaks",
+     "Water buffalo"
+    ],
+    "answer": 2,
+    "fact": "Fresh mozzarella is stretched while it is hot.",
+    "answer_say": "the water buffalo"
+   }
+  ]
+ },
+ {
+  "theme": "History: ancient Egypt",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What did ancient Egyptians write on?",
+    "options": [
+     "Papyrus",
+     "Silk",
+     "Plastic"
+    ],
+    "answer": 0,
+    "fact": "The word paper comes from the word papyrus."
+   },
+   {
+    "level": "easy",
+    "q": "What were Egyptian kings called?",
+    "options": [
+     "Emperors",
+     "Pharaohs",
+     "Sultans"
+    ],
+    "answer": 1,
+    "fact": "The word pharaoh first meant great house."
+   },
+   {
+    "level": "medium",
+    "q": "Which pet was sacred in ancient Egypt?",
+    "options": [
+     "Hamster",
+     "Parrot",
+     "Cat"
+    ],
+    "answer": 2,
+    "fact": "Some cats were even made into mummies.",
+    "answer_say": "the cat"
+   },
+   {
+    "level": "medium",
+    "q": "What has a lion body and a human head?",
+    "options": [
+     "Griffin",
+     "Centaur",
+     "Sphinx"
+    ],
+    "answer": 2,
+    "fact": "The Great Sphinx was carved from limestone.",
+    "answer_say": "the Sphinx"
+   },
+   {
+    "level": "hard",
+    "q": "Who found King Tut's tomb in 1922?",
+    "options": [
+     "Howard Carter",
+     "Marco Polo",
+     "Charles Darwin"
+    ],
+    "answer": 0,
+    "fact": "The tomb held more than 5,000 objects."
+   }
+  ]
+ },
+ {
+  "theme": "Science: rocks and gems",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What is melted rock above ground called?",
+    "options": [
+     "Magma",
+     "Lava",
+     "Gravel"
+    ],
+    "answer": 1,
+    "fact": "While it is underground, it is called magma."
+   },
+   {
+    "level": "easy",
+    "q": "What is the hardest natural mineral?",
+    "options": [
+     "Diamond",
+     "Gold",
+     "Marble"
+    ],
+    "answer": 0,
+    "fact": "Diamond scores a 10 on the Mohs hardness scale."
+   },
+   {
+    "level": "medium",
+    "q": "What color is an emerald?",
+    "options": [
+     "Red",
+     "Blue",
+     "Green"
+    ],
+    "answer": 2,
+    "fact": "Emerald is a kind of mineral called beryl."
+   },
+   {
+    "level": "medium",
+    "q": "Which rock can float on water?",
+    "options": [
+     "Granite",
+     "Pumice",
+     "Slate"
+    ],
+    "answer": 1,
+    "fact": "Pumice is full of tiny gas bubbles."
+   },
+   {
+    "level": "hard",
+    "q": "What is purple quartz called?",
+    "options": [
+     "Amethyst",
+     "Topaz",
+     "Ruby"
+    ],
+    "answer": 0,
+    "fact": "Its name comes from Greek words for not drunk.",
+    "answer_say": "amethyst"
+   }
+  ]
+ },
+ {
+  "theme": "Movies: family classics",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What is the name of Dorothy's dog?",
+    "options": [
+     "Lassie",
+     "Beethoven",
+     "Toto"
+    ],
+    "answer": 2,
+    "fact": "Toto was played by a female terrier named Terry."
+   },
+   {
+    "level": "easy",
+    "q": "Which boy flies with Tinker Bell?",
+    "options": [
+     "Pinocchio",
+     "Peter Pan",
+     "Aladdin"
+    ],
+    "answer": 1,
+    "fact": "Peter first appeared in a 1902 book for adults."
+   },
+   {
+    "level": "medium",
+    "q": "What color are Dorothy's movie slippers?",
+    "options": [
+     "Emerald green",
+     "Gold",
+     "Ruby red"
+    ],
+    "answer": 2,
+    "fact": "In the original book, the shoes are silver."
+   },
+   {
+    "level": "medium",
+    "q": "What candy does E.T. follow?",
+    "options": [
+     "Reese's Pieces",
+     "Skittles",
+     "Jelly beans"
+    ],
+    "answer": 0,
+    "fact": "Sales of the candy jumped after the movie."
+   },
+   {
+    "level": "hard",
+    "q": "Who played Mary Poppins in 1964?",
+    "options": [
+     "Audrey Hepburn",
+     "Julie Andrews",
+     "Judy Garland"
+    ],
+    "answer": 1,
+    "fact": "The role won her the Oscar for Best Actress."
+   }
+  ]
+ },
+ {
+  "theme": "US states: special places",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which state is shaped like a mitten?",
+    "options": [
+     "Ohio",
+     "Michigan",
+     "Iowa"
+    ],
+    "answer": 1,
+    "fact": "Its other big piece is called the Upper Peninsula."
+   },
+   {
+    "level": "easy",
+    "q": "Which state is famous for maple syrup?",
+    "options": [
+     "Vermont",
+     "Nevada",
+     "Alabama"
+    ],
+    "answer": 0,
+    "fact": "It takes about 40 gallons of sap to make one."
+   },
+   {
+    "level": "medium",
+    "q": "Whose state flag shows the Big Dipper?",
+    "options": [
+     "Montana",
+     "Maine",
+     "Alaska"
+    ],
+    "answer": 2,
+    "fact": "A 13 year old boy designed the flag."
+   },
+   {
+    "level": "medium",
+    "q": "Which state is the Peach State?",
+    "options": [
+     "Delaware",
+     "Georgia",
+     "Kansas"
+    ],
+    "answer": 1,
+    "fact": "Georgia also grows lots of peanuts."
+   },
+   {
+    "level": "hard",
+    "q": "Where can the public dig for diamonds?",
+    "options": [
+     "Arkansas",
+     "Nevada",
+     "Colorado"
+    ],
+    "answer": 0,
+    "fact": "Visitors may keep the diamonds they find."
+   }
+  ]
+ },
+ {
+  "theme": "Human body: teeth and hair",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "How many baby teeth do most kids get?",
+    "options": [
+     "12",
+     "40",
+     "20"
+    ],
+    "answer": 2,
+    "fact": "Most adults can have up to 32 teeth."
+   },
+   {
+    "level": "easy",
+    "q": "Which teeth usually come in last?",
+    "options": [
+     "Wisdom teeth",
+     "Front teeth",
+     "Canines"
+    ],
+    "answer": 0,
+    "fact": "Some people never get wisdom teeth at all.",
+    "answer_say": "the wisdom teeth"
+   },
+   {
+    "level": "medium",
+    "q": "What gives hair its color?",
+    "options": [
+     "Keratin",
+     "Calcium",
+     "Melanin"
+    ],
+    "answer": 2,
+    "fact": "Gray hair has very little melanin."
+   },
+   {
+    "level": "medium",
+    "q": "What is the soft center of a tooth?",
+    "options": [
+     "Enamel",
+     "Pulp",
+     "Plaque"
+    ],
+    "answer": 1,
+    "fact": "The pulp holds nerves and blood vessels.",
+    "answer_say": "the pulp"
+   },
+   {
+    "level": "hard",
+    "q": "How many hairs do you shed in a day?",
+    "options": [
+     "2 to 5",
+     "About 5,000",
+     "50 to 100"
+    ],
+    "answer": 2,
+    "fact": "This is normal, and new hairs keep growing.",
+    "answer_say": "fifty to a hundred"
+   }
+  ]
+ },
+ {
+  "theme": "Sports: in the water",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which swim stroke is done on your back?",
+    "options": [
+     "Butterfly",
+     "Backstroke",
+     "Breaststroke"
+    ],
+    "answer": 1,
+    "fact": "Backstroke races start with swimmers in the water."
+   },
+   {
+    "level": "easy",
+    "q": "Which boat uses a double-bladed paddle?",
+    "options": [
+     "Kayak",
+     "Sailboat",
+     "Ferry"
+    ],
+    "answer": 0,
+    "fact": "Arctic peoples invented the kayak long ago.",
+    "answer_say": "a kayak"
+   },
+   {
+    "level": "medium",
+    "q": "Which pool sport has goals and a ball?",
+    "options": [
+     "Water polo",
+     "Diving",
+     "Rowing"
+    ],
+    "answer": 0,
+    "fact": "Players may not stand on the bottom during play."
+   },
+   {
+    "level": "medium",
+    "q": "How long is an Olympic swimming pool?",
+    "options": [
+     "25 meters",
+     "50 meters",
+     "100 meters"
+    ],
+    "answer": 1,
+    "fact": "It holds about 660,000 gallons of water."
+   },
+   {
+    "level": "hard",
+    "q": "Where did surfing begin?",
+    "options": [
+     "Iceland",
+     "Italy",
+     "Polynesia"
+    ],
+    "answer": 2,
+    "fact": "Hawaiians called the sport he'e nalu.",
+    "fact_say": "Hawaiians called the sport hey-eh nah-loo."
+   }
+  ]
+ },
+ {
+  "theme": "Words and language: punctuation",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which mark ends a question?",
+    "options": [
+     "Question mark",
+     "Comma",
+     "Colon"
+    ],
+    "answer": 0,
+    "fact": "Spanish also puts an upside down one in front.",
+    "answer_say": "the question mark"
+   },
+   {
+    "level": "easy",
+    "q": "What are A, E, I, O and U called?",
+    "options": [
+     "Consonants",
+     "Syllables",
+     "Vowels"
+    ],
+    "answer": 2,
+    "fact": "The letter Y sometimes acts as a vowel too."
+   },
+   {
+    "level": "medium",
+    "q": "Which mark shows letters are missing?",
+    "options": [
+     "Hyphen",
+     "Apostrophe",
+     "Period"
+    ],
+    "answer": 1,
+    "fact": "In don't, it stands in for the letter O.",
+    "answer_say": "the apostrophe"
+   },
+   {
+    "level": "medium",
+    "q": "A sentence with every letter is a what?",
+    "options": [
+     "Pangram",
+     "Haiku",
+     "Anagram"
+    ],
+    "answer": 0,
+    "fact": "The quick brown fox is the famous example.",
+    "answer_say": "a pangram"
+   },
+   {
+    "level": "hard",
+    "q": "What is ?! as a single mark called?",
+    "options": [
+     "Ampersand",
+     "Ellipsis",
+     "Interrobang"
+    ],
+    "answer": 2,
+    "fact": "An ad man named Martin Speckter made it in 1962.",
+    "q_say": "What do you call a question mark and exclamation point joined into one?",
+    "answer_say": "an interrobang"
+   }
+  ]
+ },
+ {
+  "theme": "Inventions: in the kitchen",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which appliance keeps food cold?",
+    "options": [
+     "Oven",
+     "Refrigerator",
+     "Blender"
+    ],
+    "answer": 1,
+    "fact": "Before fridges, people used iceboxes with real ice.",
+    "answer_say": "the refrigerator"
+   },
+   {
+    "level": "easy",
+    "q": "What pops up when your bread is ready?",
+    "options": [
+     "Kettle",
+     "Mixer",
+     "Toaster"
+    ],
+    "answer": 2,
+    "fact": "Pop-up toasters caught on in the 1920s.",
+    "answer_say": "the toaster"
+   },
+   {
+    "level": "medium",
+    "q": "Ruth Wakefield created which treat?",
+    "options": [
+     "Chocolate chip cookie",
+     "Donut",
+     "Brownie"
+    ],
+    "answer": 0,
+    "fact": "She ran the Toll House Inn in Massachusetts.",
+    "answer_say": "the chocolate chip cookie"
+   },
+   {
+    "level": "medium",
+    "q": "Which nonstick coating was found by accident?",
+    "options": [
+     "Nylon",
+     "Teflon",
+     "Rubber"
+    ],
+    "answer": 1,
+    "fact": "A chemist discovered it by surprise in 1938."
+   },
+   {
+    "level": "hard",
+    "q": "What did Josephine Cochrane invent?",
+    "options": [
+     "Microwave",
+     "Dishwasher",
+     "Coffee maker"
+    ],
+    "answer": 1,
+    "fact": "She wanted to stop her fine china getting chipped.",
+    "answer_say": "the dishwasher"
+   }
+  ]
+ },
+ {
+  "theme": "Animals: reptiles and frogs",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What does a tadpole grow into?",
+    "options": [
+     "Frog",
+     "Fish",
+     "Lizard"
+    ],
+    "answer": 0,
+    "fact": "Its tail is slowly absorbed into its body.",
+    "answer_say": "a frog"
+   },
+   {
+    "level": "easy",
+    "q": "Which lizard is famous for changing color?",
+    "options": [
+     "Iguana",
+     "Komodo dragon",
+     "Chameleon"
+    ],
+    "answer": 2,
+    "fact": "A chameleon's eyes can look two ways at once.",
+    "answer_say": "the chameleon"
+   },
+   {
+    "level": "medium",
+    "q": "What is the largest living reptile?",
+    "options": [
+     "Green anaconda",
+     "Leatherback turtle",
+     "Saltwater crocodile"
+    ],
+    "answer": 2,
+    "fact": "Big males can grow about 20 feet long.",
+    "answer_say": "the saltwater crocodile"
+   },
+   {
+    "level": "medium",
+    "q": "What can many lizards grow back?",
+    "options": [
+     "Their tails",
+     "Their eyes",
+     "Their heads"
+    ],
+    "answer": 0,
+    "fact": "The new tail has cartilage instead of bone.",
+    "answer_say": "their tails"
+   },
+   {
+    "level": "hard",
+    "q": "Which lizard can walk across ceilings?",
+    "options": [
+     "Monitor lizard",
+     "Gecko",
+     "Horned lizard"
+    ],
+    "answer": 1,
+    "fact": "Tiny hairs on its toes help it stick.",
+    "answer_say": "the gecko"
+   }
+  ]
+ },
+ {
+  "theme": "Geography: caves and volcanoes",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What hangs down from a cave ceiling?",
+    "options": [
+     "Stalagmite",
+     "Boulder",
+     "Stalactite"
+    ],
+    "answer": 2,
+    "fact": "Stalagmites are the ones that grow from the floor.",
+    "answer_say": "a stalactite"
+   },
+   {
+    "level": "easy",
+    "q": "What is the bowl atop a volcano called?",
+    "options": [
+     "Crater",
+     "Canyon",
+     "Delta"
+    ],
+    "answer": 0,
+    "fact": "A huge collapsed one is called a caldera.",
+    "answer_say": "a crater"
+   },
+   {
+    "level": "medium",
+    "q": "Which is the Land of Fire and Ice?",
+    "options": [
+     "Ireland",
+     "Iceland",
+     "Norway"
+    ],
+    "answer": 1,
+    "fact": "It has both glaciers and active volcanoes."
+   },
+   {
+    "level": "medium",
+    "q": "Which US state has Mammoth Cave?",
+    "options": [
+     "Kentucky",
+     "New Mexico",
+     "Virginia"
+    ],
+    "answer": 0,
+    "fact": "It is the longest known cave system on Earth."
+   },
+   {
+    "level": "hard",
+    "q": "Mount Etna is on which island?",
+    "options": [
+     "Crete",
+     "Sicily",
+     "Cyprus"
+    ],
+    "answer": 1,
+    "fact": "Etna is one of the most active volcanoes on Earth."
+   }
+  ]
+ },
+ {
+  "theme": "Music: notes and tunes",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which has black and white keys?",
+    "options": [
+     "Violin",
+     "Flute",
+     "Piano"
+    ],
+    "answer": 2,
+    "fact": "Inside, little felt hammers strike the strings.",
+    "answer_say": "the piano"
+   },
+   {
+    "level": "easy",
+    "q": "Which small guitar is linked to Hawaii?",
+    "options": [
+     "Banjo",
+     "Ukulele",
+     "Mandolin"
+    ],
+    "answer": 1,
+    "fact": "Its name is often translated as jumping flea.",
+    "answer_say": "the ukulele"
+   },
+   {
+    "level": "medium",
+    "q": "What is the G clef also called?",
+    "options": [
+     "Bass clef",
+     "Alto clef",
+     "Treble clef"
+    ],
+    "answer": 2,
+    "fact": "Its curl wraps around the line for the note G.",
+    "answer_say": "the treble clef"
+   },
+   {
+    "level": "medium",
+    "q": "In music, what does piano mean?",
+    "options": [
+     "Soft",
+     "Fast",
+     "High"
+    ],
+    "answer": 0,
+    "fact": "The piano was first called the pianoforte."
+   },
+   {
+    "level": "hard",
+    "q": "Who wrote the Nutcracker ballet music?",
+    "options": [
+     "Mozart",
+     "Tchaikovsky",
+     "Bach"
+    ],
+    "answer": 1,
+    "fact": "The ballet premiered in Russia in 1892."
+   }
+  ]
  }
 ]
