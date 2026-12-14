@@ -1,11 +1,11 @@
-# Otto plan, week of 2026-12-07 (@mindsnackhere)
+# Otto plan, week of 2026-12-14 (@mindsnackhere)
 
-Source: otto/report.md (65 posts, median 648 views). No otto/outliers.md, so no competitor input this week.
+Source: otto/report.md (65 posts, median 648 views). Report is the same as last week (last refreshed Dec 8), so check the Monday report job. No otto/outliers.md, so no competitor input this week.
 
 ## (a) What won
 - No winner can be named. All 65 posts are still "untagged", so styles cannot be compared.
 - Baseline: median 648 views, 2.5% engagement, 76 shares, 99 saves. Best post 2.29x median.
-- Median views fell again: 1185, then 943, now 648. Not explained by style. Worth checking posting times and hooks.
+- Median views fell over the last three reports: 1185, 943, 648. Not explained by style. Worth checking posting times and hooks.
 - Sample per real style is 0. Too small to trust anything.
 
 ## (b) Next week's mix
