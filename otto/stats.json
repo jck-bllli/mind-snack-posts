@@ -430,8 +430,8 @@
    "style": "untagged",
    "permalink": "https://www.instagram.com/reel/DfnlDHdFLd9/",
    "posted_at": "2026-11-11T22:42:54Z",
-   "views": 1174,
-   "reach": 1064,
+   "views": 1175,
+   "reach": 1065,
    "likes": 44,
    "comments": 0,
    "shares": 0,
@@ -447,13 +447,13 @@
    "posted_at": "2026-11-12T03:49:51Z",
    "views": 541,
    "reach": 491,
-   "likes": 21,
+   "likes": 20,
    "comments": 0,
    "shares": 15,
    "saved": 1,
-   "total_interactions": 37,
+   "total_interactions": 36,
    "outlier": 0.83,
-   "eng_rate": 0.0754
+   "eng_rate": 0.0733
   },
   {
    "id": "quiz_29",
@@ -612,13 +612,13 @@
    "posted_at": "2026-11-17T00:15:33Z",
    "views": 1214,
    "reach": 1065,
-   "likes": 23,
+   "likes": 22,
    "comments": 0,
    "shares": 2,
    "saved": 3,
-   "total_interactions": 28,
+   "total_interactions": 27,
    "outlier": 1.87,
-   "eng_rate": 0.0263
+   "eng_rate": 0.0254
   },
   {
    "id": "quiz_40",
