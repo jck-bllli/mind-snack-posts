@@ -7324,5 +7324,917 @@
     "fact": "The ballet premiered in Russia in 1892."
    }
   ]
+ },
+ {
+  "theme": "Animals: tiny wonders",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What is a baby spider called?",
+    "options": [
+     "Spiderling",
+     "Cub",
+     "Pup"
+    ],
+    "answer": 0,
+    "fact": "Spiderlings can travel by floating on silk threads.",
+    "answer_say": "a spiderling"
+   },
+   {
+    "level": "easy",
+    "q": "Which insect does a waggle dance?",
+    "options": [
+     "Ant",
+     "Honey bee",
+     "Moth"
+    ],
+    "answer": 1,
+    "fact": "The dance tells other bees where flowers are.",
+    "answer_say": "the honey bee"
+   },
+   {
+    "level": "medium",
+    "q": "What is a group of ants called?",
+    "options": [
+     "Pack",
+     "Colony",
+     "Herd"
+    ],
+    "answer": 1,
+    "fact": "Some ant colonies hold millions of ants.",
+    "answer_say": "a colony"
+   },
+   {
+    "level": "medium",
+    "q": "How many wings does a housefly have?",
+    "options": [
+     "Two",
+     "Four",
+     "Six"
+    ],
+    "answer": 0,
+    "fact": "Its back wings became tiny balance stalks.",
+    "answer_say": "two"
+   },
+   {
+    "level": "hard",
+    "q": "What do monarch butterflies do each year?",
+    "options": [
+     "Hibernate",
+     "Migrate",
+     "Burrow"
+    ],
+    "answer": 1,
+    "fact": "They fly thousands of miles to stay warm.",
+    "answer_say": "migrating"
+   }
+  ]
+ },
+ {
+  "theme": "Space: spins and winds",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What is a planet's path around the Sun?",
+    "options": [
+     "Orbit",
+     "Axis",
+     "Ring"
+    ],
+    "answer": 0,
+    "fact": "Earth's orbit takes about 365 days.",
+    "answer_say": "an orbit"
+   },
+   {
+    "level": "easy",
+    "q": "What do we call a pattern of stars?",
+    "options": [
+     "Constellation",
+     "Galaxy",
+     "Comet"
+    ],
+    "answer": 0,
+    "fact": "Orion the hunter is easy to spot in winter.",
+    "answer_say": "a constellation"
+   },
+   {
+    "level": "medium",
+    "q": "Which planet could float in water?",
+    "options": [
+     "Saturn",
+     "Mercury",
+     "Mars"
+    ],
+    "answer": 0,
+    "fact": "It is mostly light gas, less dense than water.",
+    "answer_say": "Saturn"
+   },
+   {
+    "level": "medium",
+    "q": "Which planet has the shortest day?",
+    "options": [
+     "Earth",
+     "Jupiter",
+     "Mars"
+    ],
+    "answer": 1,
+    "fact": "It spins once in about ten hours.",
+    "answer_say": "Jupiter"
+   },
+   {
+    "level": "hard",
+    "q": "Which planet has the fastest winds?",
+    "options": [
+     "Neptune",
+     "Mars",
+     "Venus"
+    ],
+    "answer": 0,
+    "fact": "Its winds top one thousand miles per hour.",
+    "answer_say": "Neptune"
+   }
+  ]
+ },
+ {
+  "theme": "Human body: muscles and hands",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What joins muscle to bone?",
+    "options": [
+     "Ligament",
+     "Tendon",
+     "Cartilage"
+    ],
+    "answer": 1,
+    "fact": "The Achilles is the body's largest tendon.",
+    "answer_say": "a tendon"
+   },
+   {
+    "level": "easy",
+    "q": "What is the upper arm bone called?",
+    "options": [
+     "Femur",
+     "Radius",
+     "Humerus"
+    ],
+    "answer": 2,
+    "fact": "The funny bone is really a nerve.",
+    "answer_say": "the humerus"
+   },
+   {
+    "level": "medium",
+    "q": "How many bones are in a hand and wrist?",
+    "options": [
+     "12",
+     "27",
+     "54"
+    ],
+    "answer": 1,
+    "fact": "Your two hands hold over a quarter of your bones."
+   },
+   {
+    "level": "medium",
+    "q": "Which is the biggest muscle in the body?",
+    "options": [
+     "Biceps",
+     "Gluteus maximus",
+     "Calf"
+    ],
+    "answer": 1,
+    "fact": "It helps you stand up and climb stairs.",
+    "answer_say": "the gluteus maximus"
+   },
+   {
+    "level": "hard",
+    "q": "Who still has different fingerprints?",
+    "options": [
+     "Identical twins",
+     "Nobody",
+     "Only babies"
+    ],
+    "answer": 0,
+    "fact": "Fingerprints form before birth and never repeat.",
+    "answer_say": "identical twins"
+   }
+  ]
+ },
+ {
+  "theme": "Food: spices and herbs",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which spice comes from tree bark?",
+    "options": [
+     "Pepper",
+     "Cinnamon",
+     "Ginger"
+    ],
+    "answer": 1,
+    "fact": "Cinnamon curls up as the bark dries.",
+    "answer_say": "cinnamon"
+   },
+   {
+    "level": "easy",
+    "q": "Which herb tops a margherita pizza?",
+    "options": [
+     "Basil",
+     "Mint",
+     "Dill"
+    ],
+    "answer": 0,
+    "fact": "Basil is part of the mint family.",
+    "answer_say": "basil"
+   },
+   {
+    "level": "medium",
+    "q": "What gives curry its yellow color?",
+    "options": [
+     "Turmeric",
+     "Paprika",
+     "Mustard seed"
+    ],
+    "answer": 0,
+    "fact": "Turmeric is a root related to ginger.",
+    "answer_say": "turmeric"
+   },
+   {
+    "level": "medium",
+    "q": "Vanilla beans come from which plant?",
+    "options": [
+     "Cactus",
+     "Orchid",
+     "Grass"
+    ],
+    "answer": 1,
+    "fact": "Each vanilla flower blooms for just one day.",
+    "answer_say": "an orchid"
+   },
+   {
+    "level": "hard",
+    "q": "Mace comes from the same fruit as what?",
+    "options": [
+     "Nutmeg",
+     "Clove",
+     "Anise"
+    ],
+    "answer": 0,
+    "fact": "Nutmeg is the seed, mace is its red coat.",
+    "answer_say": "nutmeg"
+   }
+  ]
+ },
+ {
+  "theme": "History: ancient Rome",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What did Romans call the Mediterranean?",
+    "options": [
+     "Our Sea",
+     "Big Lake",
+     "Blue Road"
+    ],
+    "answer": 0,
+    "fact": "Rome ruled lands all around its shores.",
+    "answer_say": "Our Sea"
+   },
+   {
+    "level": "easy",
+    "q": "What language did the Romans speak?",
+    "options": [
+     "Greek",
+     "Latin",
+     "Italian"
+    ],
+    "answer": 1,
+    "fact": "Doctors and lawyers still use Latin words.",
+    "answer_say": "Latin"
+   },
+   {
+    "level": "medium",
+    "q": "Which Roman numeral means 50?",
+    "options": [
+     "L",
+     "C",
+     "D"
+    ],
+    "answer": 0,
+    "fact": "C is 100 and D is 500.",
+    "answer_say": "L"
+   },
+   {
+    "level": "medium",
+    "q": "What number is the Roman numeral IX?",
+    "options": [
+     "6",
+     "9",
+     "11"
+    ],
+    "answer": 1,
+    "fact": "Romans put I before X to subtract one.",
+    "answer_say": "nine"
+   },
+   {
+    "level": "hard",
+    "q": "Who was the first Roman emperor?",
+    "options": [
+     "Nero",
+     "Augustus",
+     "Caesar"
+    ],
+    "answer": 1,
+    "fact": "He ruled for over 40 years.",
+    "answer_say": "Augustus"
+   }
+  ]
+ },
+ {
+  "theme": "Sports: soccer",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which shapes make a classic soccer ball?",
+    "options": [
+     "Pentagons and hexagons",
+     "Squares and circles",
+     "Triangles only"
+    ],
+    "answer": 0,
+    "fact": "It has twelve pentagons and twenty hexagons.",
+    "answer_say": "pentagons and hexagons"
+   },
+   {
+    "level": "easy",
+    "q": "Who may use hands in soccer?",
+    "options": [
+     "Striker",
+     "Goalkeeper",
+     "Referee"
+    ],
+    "answer": 1,
+    "fact": "Only inside their own penalty area.",
+    "answer_say": "the goalkeeper"
+   },
+   {
+    "level": "medium",
+    "q": "How long is a standard soccer match?",
+    "options": [
+     "60 minutes",
+     "90 minutes",
+     "120 minutes"
+    ],
+    "answer": 1,
+    "fact": "It is two halves of 45 minutes each.",
+    "answer_say": "ninety minutes"
+   },
+   {
+    "level": "medium",
+    "q": "Which card sends a player off?",
+    "options": [
+     "Yellow",
+     "Green",
+     "Red"
+    ],
+    "answer": 2,
+    "fact": "A yellow card is only a warning.",
+    "answer_say": "the red card"
+   },
+   {
+    "level": "hard",
+    "q": "Who hosted the first World Cup in 1930?",
+    "options": [
+     "Brazil",
+     "Uruguay",
+     "Italy"
+    ],
+    "answer": 1,
+    "fact": "Uruguay hosted it and also won.",
+    "answer_say": "Uruguay"
+   }
+  ]
+ },
+ {
+  "theme": "Science: magnets and electricity",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What do two north magnet poles do?",
+    "options": [
+     "Push apart",
+     "Stick together",
+     "Spin"
+    ],
+    "answer": 0,
+    "fact": "Opposite poles pull together.",
+    "answer_say": "pushing apart"
+   },
+   {
+    "level": "easy",
+    "q": "Which metal do magnets stick to?",
+    "options": [
+     "Gold",
+     "Iron",
+     "Aluminum"
+    ],
+    "answer": 1,
+    "fact": "Steel sticks too, because it contains iron.",
+    "answer_say": "iron"
+   },
+   {
+    "level": "medium",
+    "q": "What gives Earth a magnetic field?",
+    "options": [
+     "Its moving liquid core",
+     "The Moon",
+     "The oceans"
+    ],
+    "answer": 0,
+    "fact": "That field is what guides compass needles.",
+    "answer_say": "its moving liquid core"
+   },
+   {
+    "level": "medium",
+    "q": "Which material conducts electricity well?",
+    "options": [
+     "Rubber",
+     "Copper",
+     "Wood"
+    ],
+    "answer": 1,
+    "fact": "That is why wires are made of copper.",
+    "answer_say": "copper"
+   },
+   {
+    "level": "hard",
+    "q": "Rubbing a balloon on hair makes what?",
+    "options": [
+     "Static electricity",
+     "Magnetism",
+     "Heat"
+    ],
+    "answer": 0,
+    "fact": "The rubbing moves tiny charges between them.",
+    "answer_say": "static electricity"
+   }
+  ]
+ },
+ {
+  "theme": "Geography: oceans and continents",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which ocean lies between Europe and America?",
+    "options": [
+     "Atlantic",
+     "Indian",
+     "Arctic"
+    ],
+    "answer": 0,
+    "fact": "It grows wider by about an inch each year.",
+    "answer_say": "the Atlantic"
+   },
+   {
+    "level": "easy",
+    "q": "Which continent is the biggest?",
+    "options": [
+     "Africa",
+     "Asia",
+     "Europe"
+    ],
+    "answer": 1,
+    "fact": "Over half of all people live there.",
+    "answer_say": "Asia"
+   },
+   {
+    "level": "medium",
+    "q": "Which ocean is the warmest?",
+    "options": [
+     "Indian",
+     "Arctic",
+     "Atlantic"
+    ],
+    "answer": 0,
+    "fact": "It lies between Africa and Australia.",
+    "answer_say": "the Indian Ocean"
+   },
+   {
+    "level": "medium",
+    "q": "Which ocean circles Antarctica?",
+    "options": [
+     "Southern",
+     "Arctic",
+     "Indian"
+    ],
+    "answer": 0,
+    "fact": "It is the newest ocean to get a name.",
+    "answer_say": "the Southern Ocean"
+   },
+   {
+    "level": "hard",
+    "q": "Which continent has no countries?",
+    "options": [
+     "Antarctica",
+     "Australia",
+     "Europe"
+    ],
+    "answer": 0,
+    "fact": "A treaty sets it aside for science.",
+    "answer_say": "Antarctica"
+   }
+  ]
+ },
+ {
+  "theme": "Art: sculpture and landmarks",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What made the Statue of Liberty green?",
+    "options": [
+     "Paint",
+     "Aged copper",
+     "Moss"
+    ],
+    "answer": 1,
+    "fact": "It was shiny brown copper when new.",
+    "answer_say": "aged copper"
+   },
+   {
+    "level": "easy",
+    "q": "Which Italian city has a leaning tower?",
+    "options": [
+     "Pisa",
+     "Rome",
+     "Venice"
+    ],
+    "answer": 0,
+    "fact": "It started leaning while it was being built.",
+    "answer_say": "Pisa"
+   },
+   {
+    "level": "medium",
+    "q": "Which statue did Michelangelo carve?",
+    "options": [
+     "David",
+     "The Thinker",
+     "Venus"
+    ],
+    "answer": 0,
+    "fact": "It stands about 17 feet tall.",
+    "answer_say": "David"
+   },
+   {
+    "level": "medium",
+    "q": "Which tool does a sculptor use on stone?",
+    "options": [
+     "Chisel",
+     "Brush",
+     "Palette"
+    ],
+    "answer": 0,
+    "fact": "Michelangelo used one to carve David.",
+    "answer_say": "a chisel"
+   },
+   {
+    "level": "hard",
+    "q": "What are sculptures that move in the breeze?",
+    "options": [
+     "Mobiles",
+     "Murals",
+     "Totems"
+    ],
+    "answer": 0,
+    "fact": "Alexander Calder made them famous.",
+    "q_say": "What do we call sculptures that move in the breeze?",
+    "answer_say": "mobiles"
+   }
+  ]
+ },
+ {
+  "theme": "Dinosaurs: meet the stars",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What did T. rex eat?",
+    "options": [
+     "Meat",
+     "Leaves",
+     "Fish only"
+    ],
+    "answer": 0,
+    "fact": "It had one of the strongest bites on land.",
+    "q_say": "What did T rex eat?",
+    "answer_say": "meat"
+   },
+   {
+    "level": "easy",
+    "q": "Dinosaurs lived in which era?",
+    "options": [
+     "Mesozoic",
+     "Ice Age",
+     "Stone Age"
+    ],
+    "answer": 0,
+    "fact": "That era lasted about 180 million years.",
+    "answer_say": "the Mesozoic"
+   },
+   {
+    "level": "medium",
+    "q": "What is a plant-eater called?",
+    "options": [
+     "Carnivore",
+     "Herbivore",
+     "Omnivore"
+    ],
+    "answer": 1,
+    "fact": "Most of the biggest dinosaurs ate plants.",
+    "answer_say": "a herbivore"
+   },
+   {
+    "level": "medium",
+    "q": "Which dinosaur had spikes on its thumbs?",
+    "options": [
+     "Iguanodon",
+     "Triceratops",
+     "T. rex"
+    ],
+    "answer": 0,
+    "fact": "It was one of the first dinosaurs ever named.",
+    "answer_say": "Iguanodon"
+   },
+   {
+    "level": "hard",
+    "q": "Velociraptor was about as big as a what?",
+    "options": [
+     "Turkey",
+     "Horse",
+     "Bus"
+    ],
+    "answer": 0,
+    "fact": "It also had feathers.",
+    "q_say": "Velociraptor was about as big as what?",
+    "answer_say": "a turkey"
+   }
+  ]
+ },
+ {
+  "theme": "Weather: hot and cold",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Water boils at what Celsius?",
+    "options": [
+     "50",
+     "100",
+     "200"
+    ],
+    "answer": 1,
+    "fact": "Water boils at lower heat on tall mountains.",
+    "answer_say": "one hundred"
+   },
+   {
+    "level": "easy",
+    "q": "What is a long dry spell called?",
+    "options": [
+     "Drought",
+     "Monsoon",
+     "Blizzard"
+    ],
+    "answer": 0,
+    "fact": "Droughts can last for years.",
+    "answer_say": "a drought"
+   },
+   {
+    "level": "medium",
+    "q": "What is hail made of?",
+    "options": [
+     "Ice",
+     "Snow",
+     "Frozen rain only"
+    ],
+    "answer": 0,
+    "fact": "Hailstones grow in layers inside storm clouds.",
+    "answer_say": "ice"
+   },
+   {
+    "level": "medium",
+    "q": "Which season has the longest days?",
+    "options": [
+     "Spring",
+     "Summer",
+     "Winter"
+    ],
+    "answer": 1,
+    "fact": "The summer solstice is the longest day.",
+    "answer_say": "summer"
+   },
+   {
+    "level": "hard",
+    "q": "What does a barometer measure?",
+    "options": [
+     "Wind",
+     "Air pressure",
+     "Rainfall"
+    ],
+    "answer": 1,
+    "fact": "Falling pressure often means stormy weather.",
+    "answer_say": "air pressure"
+   }
+  ]
+ },
+ {
+  "theme": "Animals: Down Under",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which Aussie animal hops on big back legs?",
+    "options": [
+     "Kangaroo",
+     "Koala",
+     "Wombat"
+    ],
+    "answer": 0,
+    "fact": "Kangaroos cannot easily hop backward.",
+    "answer_say": "the kangaroo"
+   },
+   {
+    "level": "easy",
+    "q": "Which big Aussie bird cannot fly?",
+    "options": [
+     "Emu",
+     "Eagle",
+     "Parrot"
+    ],
+    "answer": 0,
+    "fact": "Emus can run about 30 miles per hour.",
+    "answer_say": "the emu"
+   },
+   {
+    "level": "medium",
+    "q": "What are Australia's wild dogs called?",
+    "options": [
+     "Dingoes",
+     "Jackals",
+     "Coyotes"
+    ],
+    "answer": 0,
+    "fact": "Dingoes howl more than they bark.",
+    "answer_say": "dingoes"
+   },
+   {
+    "level": "medium",
+    "q": "Which Aussie bird is known for its laugh?",
+    "options": [
+     "Kookaburra",
+     "Magpie",
+     "Cockatoo"
+    ],
+    "answer": 0,
+    "fact": "Its call sounds just like laughing.",
+    "answer_say": "the kookaburra"
+   },
+   {
+    "level": "hard",
+    "q": "The Tasmanian devil is what kind of animal?",
+    "options": [
+     "Marsupial",
+     "Bat",
+     "Rodent"
+    ],
+    "answer": 0,
+    "fact": "Its loud screech inspired its scary name.",
+    "answer_say": "a marsupial"
+   }
+  ]
+ },
+ {
+  "theme": "Words and language: around the world",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Japanese kanji came from which language?",
+    "options": [
+     "Chinese",
+     "Korean",
+     "Thai"
+    ],
+    "answer": 0,
+    "fact": "Japan borrowed these characters long ago.",
+    "answer_say": "Chinese"
+   },
+   {
+    "level": "easy",
+    "q": "What does ciao mean in Italian?",
+    "options": [
+     "Hello and goodbye",
+     "Thank you",
+     "Good night"
+    ],
+    "answer": 0,
+    "fact": "It began as a Venetian phrase for your servant.",
+    "answer_say": "hello and goodbye"
+   },
+   {
+    "level": "medium",
+    "q": "Which language has the most native speakers?",
+    "options": [
+     "English",
+     "Mandarin Chinese",
+     "Spanish"
+    ],
+    "answer": 1,
+    "fact": "Nearly a billion people speak it first.",
+    "answer_say": "Mandarin Chinese"
+   },
+   {
+    "level": "medium",
+    "q": "Which language gave us kindergarten?",
+    "options": [
+     "German",
+     "French",
+     "Latin"
+    ],
+    "answer": 0,
+    "fact": "It means children garden.",
+    "answer_say": "German"
+   },
+   {
+    "level": "hard",
+    "q": "Which country has over 800 languages?",
+    "options": [
+     "Germany",
+     "Papua New Guinea",
+     "Canada"
+    ],
+    "answer": 1,
+    "fact": "That is about one tenth of all languages.",
+    "answer_say": "Papua New Guinea"
+   }
+  ]
+ },
+ {
+  "theme": "Inventions: light and power",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What do solar panels use for power?",
+    "options": [
+     "Wind",
+     "Sunlight",
+     "Water"
+    ],
+    "answer": 1,
+    "fact": "They turn light straight into electricity.",
+    "answer_say": "sunlight"
+   },
+   {
+    "level": "easy",
+    "q": "What glows inside an old light bulb?",
+    "options": [
+     "Filament",
+     "Magnet",
+     "Battery"
+    ],
+    "answer": 0,
+    "fact": "Early bulbs used thin threads of carbon.",
+    "answer_say": "the filament"
+   },
+   {
+    "level": "medium",
+    "q": "Who made the first battery in 1800?",
+    "options": [
+     "Volta",
+     "Bell",
+     "Newton"
+    ],
+    "answer": 0,
+    "fact": "The volt is named after him.",
+    "answer_say": "Volta"
+   },
+   {
+    "level": "medium",
+    "q": "Which inventor is the watt named after?",
+    "options": [
+     "James Watt",
+     "Thomas Edison",
+     "Tesla"
+    ],
+    "answer": 0,
+    "fact": "He greatly improved the steam engine.",
+    "answer_say": "James Watt"
+   },
+   {
+    "level": "hard",
+    "q": "Franklin invented what for roofs?",
+    "options": [
+     "Lightning rod",
+     "Elevator",
+     "Chimney"
+    ],
+    "answer": 0,
+    "fact": "It guides lightning safely into the ground.",
+    "answer_say": "the lightning rod"
+   }
+  ]
  }
 ]
