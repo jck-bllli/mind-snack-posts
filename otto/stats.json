@@ -6,7 +6,7 @@
    "posts": 65,
    "median_views": 648,
    "avg_outlier": 1.16,
-   "median_eng_rate": 0.0252,
+   "median_eng_rate": 0.0251,
    "shares": 76,
    "saves": 99
   }
@@ -40,15 +40,15 @@
    "style": "untagged",
    "permalink": "https://www.instagram.com/reel/DfERFFMilo8/",
    "posted_at": "2026-10-29T05:35:00Z",
-   "views": 149,
-   "reach": 117,
+   "views": 150,
+   "reach": 118,
    "likes": 3,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
    "outlier": 0.23,
-   "eng_rate": 0.0256
+   "eng_rate": 0.0254
   },
   {
    "id": "quiz_1",
@@ -132,13 +132,13 @@
    "posted_at": "2026-11-02T23:30:23Z",
    "views": 1364,
    "reach": 1166,
-   "likes": 43,
+   "likes": 42,
    "comments": 0,
    "shares": 1,
    "saved": 4,
-   "total_interactions": 48,
+   "total_interactions": 47,
    "outlier": 2.1,
-   "eng_rate": 0.0412
+   "eng_rate": 0.0403
   },
   {
    "id": "quiz_7",
@@ -250,15 +250,15 @@
    "style": "untagged",
    "permalink": "https://www.instagram.com/reel/DfbJT-RmTVh/",
    "posted_at": "2026-11-07T02:49:39Z",
-   "views": 1224,
-   "reach": 1073,
+   "views": 1226,
+   "reach": 1074,
    "likes": 21,
    "comments": 1,
    "shares": 0,
    "saved": 5,
    "total_interactions": 27,
    "outlier": 1.89,
-   "eng_rate": 0.0252
+   "eng_rate": 0.0251
   },
   {
    "id": "quiz_16",
