@@ -8236,5 +8236,917 @@
     "answer_say": "the lightning rod"
    }
   ]
+ },
+ {
+  "theme": "Human body: digestion",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Where does digestion start?",
+    "options": [
+     "Stomach",
+     "Mouth",
+     "Nose"
+    ],
+    "answer": 1,
+    "fact": "Saliva starts breaking down food.",
+    "answer_say": "the mouth"
+   },
+   {
+    "level": "easy",
+    "q": "Which organ churns your food?",
+    "options": [
+     "Stomach",
+     "Lung",
+     "Kidney"
+    ],
+    "answer": 0,
+    "fact": "Its muscles squeeze food into a paste.",
+    "answer_say": "the stomach"
+   },
+   {
+    "level": "medium",
+    "q": "What acid is in your stomach?",
+    "options": [
+     "Citric acid",
+     "Hydrochloric acid",
+     "Sulfuric acid"
+    ],
+    "answer": 1,
+    "fact": "It helps kill germs in your food."
+   },
+   {
+    "level": "medium",
+    "q": "How long is the small intestine?",
+    "options": [
+     "About 1 meter",
+     "About 6 meters",
+     "About 60 meters"
+    ],
+    "answer": 1,
+    "fact": "It is folded up neatly inside your belly.",
+    "answer_say": "about 6 meters"
+   },
+   {
+    "level": "hard",
+    "q": "Which organ makes bile?",
+    "options": [
+     "Liver",
+     "Pancreas",
+     "Spleen"
+    ],
+    "answer": 0,
+    "fact": "Bile helps break down fat.",
+    "answer_say": "the liver"
+   }
+  ]
+ },
+ {
+  "theme": "Ocean: tides and waves",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What mainly causes tides?",
+    "options": [
+     "Wind",
+     "The Moon",
+     "Fish"
+    ],
+    "answer": 1,
+    "fact": "The Moon's gravity pulls on the sea.",
+    "answer_say": "the Moon"
+   },
+   {
+    "level": "easy",
+    "q": "What mostly makes ocean waves?",
+    "options": [
+     "Wind",
+     "Whales",
+     "Boats"
+    ],
+    "answer": 0,
+    "fact": "Wind blowing over water makes ripples.",
+    "answer_say": "wind"
+   },
+   {
+    "level": "medium",
+    "q": "Most coasts get how many high tides?",
+    "options": [
+     "One a day",
+     "Two a day",
+     "Ten a day"
+    ],
+    "answer": 1,
+    "fact": "Most coasts have two highs and two lows.",
+    "answer_say": "two a day"
+   },
+   {
+    "level": "medium",
+    "q": "Which sea lets you float easily?",
+    "options": [
+     "Dead Sea",
+     "Red Sea",
+     "Black Sea"
+    ],
+    "answer": 0,
+    "fact": "Its water is far saltier than the ocean.",
+    "answer_say": "the Dead Sea"
+   },
+   {
+    "level": "hard",
+    "q": "Which bay is famous for huge tides?",
+    "options": [
+     "Bay of Fundy",
+     "Hudson Bay",
+     "Bay of Bengal"
+    ],
+    "answer": 0,
+    "fact": "Its tides can rise about fifty feet.",
+    "answer_say": "the Bay of Fundy"
+   }
+  ]
+ },
+ {
+  "theme": "Animals: homes and nests",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What do beavers build?",
+    "options": [
+     "Dams",
+     "Webs",
+     "Hives"
+    ],
+    "answer": 0,
+    "fact": "Dams make ponds around their lodges.",
+    "answer_say": "dams"
+   },
+   {
+    "level": "easy",
+    "q": "Where does a bee colony live?",
+    "options": [
+     "Den",
+     "Hive",
+     "Burrow"
+    ],
+    "answer": 1,
+    "fact": "A hive can hold tens of thousands of bees.",
+    "answer_say": "a hive"
+   },
+   {
+    "level": "medium",
+    "q": "What is a rabbit's underground home?",
+    "options": [
+     "Lodge",
+     "Warren",
+     "Nest"
+    ],
+    "answer": 1,
+    "fact": "A warren has many connected tunnels.",
+    "answer_say": "a warren"
+   },
+   {
+    "level": "medium",
+    "q": "Which bird weaves hanging nests?",
+    "options": [
+     "Weaverbird",
+     "Owl",
+     "Penguin"
+    ],
+    "answer": 0,
+    "fact": "Males weave nests from grass and leaves.",
+    "answer_say": "the weaverbird"
+   },
+   {
+    "level": "hard",
+    "q": "Which ants grow their own fungus?",
+    "options": [
+     "Fire ants",
+     "Leafcutter ants",
+     "Army ants"
+    ],
+    "answer": 1,
+    "fact": "They feed leaves to a fungus garden.",
+    "answer_say": "leafcutter ants"
+   }
+  ]
+ },
+ {
+  "theme": "History: explorers",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Columbus crossed which ocean in 1492?",
+    "options": [
+     "Atlantic",
+     "Pacific",
+     "Indian"
+    ],
+    "answer": 0,
+    "fact": "He left Spain with three ships.",
+    "answer_say": "the Atlantic"
+   },
+   {
+    "level": "easy",
+    "q": "Who sailed in longships?",
+    "options": [
+     "Romans",
+     "Vikings",
+     "Aztecs"
+    ],
+    "answer": 1,
+    "fact": "Their ships were fast and shallow.",
+    "answer_say": "the Vikings"
+   },
+   {
+    "level": "medium",
+    "q": "Who first reached the South Pole?",
+    "options": [
+     "Amundsen",
+     "Columbus",
+     "Cook"
+    ],
+    "answer": 0,
+    "fact": "He got there in December 1911.",
+    "answer_say": "Amundsen"
+   },
+   {
+    "level": "medium",
+    "q": "Marco Polo traveled to which land?",
+    "options": [
+     "China",
+     "Brazil",
+     "Canada"
+    ],
+    "answer": 0,
+    "fact": "He wrote a famous book about the trip.",
+    "answer_say": "China"
+   },
+   {
+    "level": "hard",
+    "q": "Who gave the Pacific its name?",
+    "options": [
+     "Magellan",
+     "Columbus",
+     "Drake"
+    ],
+    "answer": 0,
+    "fact": "Pacific means peaceful.",
+    "answer_say": "Magellan"
+   }
+  ]
+ },
+ {
+  "theme": "Food: baking and eggs",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which grain makes most bread flour?",
+    "options": [
+     "Wheat",
+     "Rice",
+     "Corn"
+    ],
+    "answer": 0,
+    "fact": "Wheat has gluten that makes dough stretchy.",
+    "answer_say": "wheat"
+   },
+   {
+    "level": "easy",
+    "q": "What is the yellow part of an egg?",
+    "options": [
+     "Shell",
+     "Yolk",
+     "White"
+    ],
+    "answer": 1,
+    "fact": "The yolk feeds a growing chick.",
+    "answer_say": "the yolk"
+   },
+   {
+    "level": "medium",
+    "q": "Sourdough gets its tang from what?",
+    "options": [
+     "Lemon juice",
+     "Wild yeast and bacteria",
+     "Vinegar"
+    ],
+    "answer": 1,
+    "fact": "A living starter gives it flavor.",
+    "answer_say": "wild yeast and bacteria"
+   },
+   {
+    "level": "medium",
+    "q": "How often can a hen lay an egg?",
+    "options": [
+     "Once a day",
+     "Once a week",
+     "Once a month"
+    ],
+    "answer": 0,
+    "fact": "Good layers lay almost every day.",
+    "answer_say": "about once a day"
+   },
+   {
+    "level": "hard",
+    "q": "Which gas puffs up bread dough?",
+    "options": [
+     "Helium",
+     "Oxygen",
+     "Carbon dioxide"
+    ],
+    "answer": 2,
+    "fact": "Yeast makes it while eating sugar.",
+    "answer_say": "carbon dioxide"
+   }
+  ]
+ },
+ {
+  "theme": "Science: states of matter",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Freezing turns water into what?",
+    "options": [
+     "Ice",
+     "Steam",
+     "Mud"
+    ],
+    "answer": 0,
+    "fact": "Water freezes at zero degrees Celsius.",
+    "answer_say": "ice"
+   },
+   {
+    "level": "easy",
+    "q": "What does melted ice become?",
+    "options": [
+     "Water",
+     "Steam",
+     "Air"
+    ],
+    "answer": 0,
+    "fact": "Melting turns a solid into a liquid.",
+    "answer_say": "water"
+   },
+   {
+    "level": "medium",
+    "q": "Which metal is liquid in a room?",
+    "options": [
+     "Iron",
+     "Mercury",
+     "Gold"
+    ],
+    "answer": 1,
+    "fact": "Most metals stay solid at room temperature.",
+    "answer_say": "mercury"
+   },
+   {
+    "level": "medium",
+    "q": "What is dry ice made of?",
+    "options": [
+     "Frozen water",
+     "Frozen carbon dioxide",
+     "Frozen air"
+    ],
+    "answer": 1,
+    "fact": "It turns straight from solid to gas.",
+    "answer_say": "frozen carbon dioxide"
+   },
+   {
+    "level": "hard",
+    "q": "The Sun is mostly which state?",
+    "options": [
+     "Plasma",
+     "Liquid",
+     "Solid"
+    ],
+    "answer": 0,
+    "fact": "Plasma is a very hot, charged gas.",
+    "answer_say": "plasma"
+   }
+  ]
+ },
+ {
+  "theme": "Geography: Europe",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Which country is shaped like a boot?",
+    "options": [
+     "Spain",
+     "Italy",
+     "Greece"
+    ],
+    "answer": 1,
+    "fact": "Its shape is easy to spot on a map.",
+    "answer_say": "Italy"
+   },
+   {
+    "level": "easy",
+    "q": "What is the capital of Spain?",
+    "options": [
+     "Madrid",
+     "Lisbon",
+     "Rome"
+    ],
+    "answer": 0,
+    "fact": "It sits near the middle of the country.",
+    "answer_say": "Madrid"
+   },
+   {
+    "level": "medium",
+    "q": "Which river flows through Paris?",
+    "options": [
+     "Thames",
+     "Seine",
+     "Danube"
+    ],
+    "answer": 1,
+    "fact": "It winds through the heart of the city.",
+    "answer_say": "the Seine"
+   },
+   {
+    "level": "medium",
+    "q": "Which country is famous for fjords?",
+    "options": [
+     "Norway",
+     "Egypt",
+     "Brazil"
+    ],
+    "answer": 0,
+    "fact": "Fjords are deep inlets carved by ice.",
+    "answer_say": "Norway"
+   },
+   {
+    "level": "hard",
+    "q": "Which is Europe's longest river?",
+    "options": [
+     "Rhine",
+     "Volga",
+     "Danube"
+    ],
+    "answer": 1,
+    "fact": "It flows through Russia to the Caspian Sea.",
+    "answer_say": "the Volga"
+   }
+  ]
+ },
+ {
+  "theme": "Music: strings and keys",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "How many strings does a violin have?",
+    "options": [
+     "Two",
+     "Four",
+     "Eight"
+    ],
+    "answer": 1,
+    "fact": "Its strings are tuned a fifth apart.",
+    "answer_say": "four"
+   },
+   {
+    "level": "easy",
+    "q": "What color are most piano keys?",
+    "options": [
+     "Black and white",
+     "Red and blue",
+     "Green"
+    ],
+    "answer": 0,
+    "fact": "Some pianos have colored keys, but few.",
+    "answer_say": "black and white"
+   },
+   {
+    "level": "medium",
+    "q": "Which instrument uses a slide?",
+    "options": [
+     "Flute",
+     "Trombone",
+     "Drum"
+    ],
+    "answer": 1,
+    "fact": "A trombone player slides to change pitch.",
+    "answer_say": "the trombone"
+   },
+   {
+    "level": "medium",
+    "q": "Which is bigger, a cello or a violin?",
+    "options": [
+     "Cello",
+     "Violin",
+     "Same size"
+    ],
+    "answer": 0,
+    "fact": "A cello is played sitting down.",
+    "answer_say": "the cello"
+   },
+   {
+    "level": "hard",
+    "q": "What is a piano's full old name?",
+    "options": [
+     "Pianoforte",
+     "Clavichord",
+     "Harpsichord"
+    ],
+    "answer": 0,
+    "fact": "It means soft and loud in Italian.",
+    "answer_say": "the pianoforte"
+   }
+  ]
+ },
+ {
+  "theme": "Space: planet puzzles",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What is Pluto now classed as?",
+    "options": [
+     "Dwarf planet",
+     "Moon",
+     "Comet"
+    ],
+    "answer": 0,
+    "fact": "It was reclassified in 2006.",
+    "answer_say": "a dwarf planet"
+   },
+   {
+    "level": "easy",
+    "q": "How long is Earth's trip around the Sun?",
+    "options": [
+     "One day",
+     "One year",
+     "One month"
+    ],
+    "answer": 1,
+    "fact": "It takes about 365 days.",
+    "answer_say": "one year",
+    "fact_say": "It takes about three hundred sixty five days."
+   },
+   {
+    "level": "medium",
+    "q": "Saturn is mostly made of what?",
+    "options": [
+     "Rock",
+     "Hydrogen and helium",
+     "Water"
+    ],
+    "answer": 1,
+    "fact": "It is less dense than water.",
+    "answer_say": "hydrogen and helium"
+   },
+   {
+    "level": "medium",
+    "q": "Which planet is farthest from the Sun?",
+    "options": [
+     "Uranus",
+     "Neptune",
+     "Saturn"
+    ],
+    "answer": 1,
+    "fact": "One trip around the Sun takes 165 years.",
+    "answer_say": "Neptune",
+    "fact_say": "One trip around the Sun takes one hundred sixty five years."
+   },
+   {
+    "level": "hard",
+    "q": "Which planet has a day longer than its year?",
+    "options": [
+     "Venus",
+     "Mars",
+     "Earth"
+    ],
+    "answer": 0,
+    "fact": "One Venus day lasts 243 Earth days.",
+    "answer_say": "Venus",
+    "fact_say": "One Venus day lasts two hundred forty three Earth days."
+   }
+  ]
+ },
+ {
+  "theme": "Words and language: animal groups",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "A group of bees is called what?",
+    "options": [
+     "A pride",
+     "A swarm",
+     "A herd"
+    ],
+    "answer": 1,
+    "fact": "A swarm follows its queen.",
+    "answer_say": "a swarm"
+   },
+   {
+    "level": "easy",
+    "q": "A group of wolves is called what?",
+    "options": [
+     "Pack",
+     "School",
+     "Nest"
+    ],
+    "answer": 0,
+    "fact": "Wolves hunt and travel together.",
+    "answer_say": "a pack"
+   },
+   {
+    "level": "medium",
+    "q": "A group of owls is called what?",
+    "options": [
+     "A herd",
+     "A parliament",
+     "A pack"
+    ],
+    "answer": 1,
+    "fact": "It is a funny old name for owls.",
+    "answer_say": "a parliament"
+   },
+   {
+    "level": "medium",
+    "q": "A group of flamingos is called what?",
+    "options": [
+     "A flamboyance",
+     "A pack",
+     "A swarm"
+    ],
+    "answer": 0,
+    "fact": "That is a flashy name for pink birds.",
+    "answer_say": "a flamboyance"
+   },
+   {
+    "level": "hard",
+    "q": "A group of ferrets is called what?",
+    "options": [
+     "A hive",
+     "A business",
+     "A pack"
+    ],
+    "answer": 1,
+    "fact": "Yes, a group of ferrets is a business.",
+    "answer_say": "a business"
+   }
+  ]
+ },
+ {
+  "theme": "Sports: hoops and diamonds",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "How many players per side in basketball?",
+    "options": [
+     "Five",
+     "Seven",
+     "Nine"
+    ],
+    "answer": 0,
+    "fact": "Teams often call them the starting five.",
+    "answer_say": "five"
+   },
+   {
+    "level": "easy",
+    "q": "How many strikes put a batter out?",
+    "options": [
+     "Two",
+     "Three",
+     "Five"
+    ],
+    "answer": 1,
+    "fact": "Three strikes ends the batter's turn.",
+    "answer_say": "three"
+   },
+   {
+    "level": "medium",
+    "q": "How many bases are on a baseball field?",
+    "options": [
+     "Three",
+     "Four",
+     "Five"
+    ],
+    "answer": 1,
+    "fact": "Home plate counts as the fourth one.",
+    "answer_say": "four"
+   },
+   {
+    "level": "medium",
+    "q": "How many innings in a baseball game?",
+    "options": [
+     "Six",
+     "Nine",
+     "Twelve"
+    ],
+    "answer": 1,
+    "fact": "Extra innings are played if it is tied.",
+    "answer_say": "nine"
+   },
+   {
+    "level": "hard",
+    "q": "Who invented basketball?",
+    "options": [
+     "Naismith",
+     "Edison",
+     "Ford"
+    ],
+    "answer": 0,
+    "fact": "He first used peach baskets as hoops.",
+    "answer_say": "James Naismith"
+   }
+  ]
+ },
+ {
+  "theme": "Weather: clouds and rainbows",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What are clouds made of?",
+    "options": [
+     "Smoke",
+     "Tiny water drops",
+     "Cotton"
+    ],
+    "answer": 1,
+    "fact": "Some clouds are made of ice crystals.",
+    "answer_say": "tiny water drops"
+   },
+   {
+    "level": "easy",
+    "q": "What are frozen balls of rain called?",
+    "options": [
+     "Hail",
+     "Fog",
+     "Dew"
+    ],
+    "answer": 0,
+    "fact": "Hail grows in layers inside storm clouds.",
+    "answer_say": "hail"
+   },
+   {
+    "level": "medium",
+    "q": "Which cloud brings thunderstorms?",
+    "options": [
+     "Cirrus",
+     "Cumulonimbus",
+     "Stratus"
+    ],
+    "answer": 1,
+    "fact": "These storm clouds tower miles high.",
+    "answer_say": "the cumulonimbus"
+   },
+   {
+    "level": "medium",
+    "q": "What do you notice first in a storm?",
+    "options": [
+     "Thunder",
+     "Lightning",
+     "Rain"
+    ],
+    "answer": 1,
+    "fact": "Light travels much faster than sound.",
+    "answer_say": "the lightning"
+   },
+   {
+    "level": "hard",
+    "q": "Which clouds are high and wispy?",
+    "options": [
+     "Cirrus",
+     "Cumulus",
+     "Stratus"
+    ],
+    "answer": 0,
+    "fact": "Cirrus clouds are made of ice crystals.",
+    "answer_say": "cirrus clouds"
+   }
+  ]
+ },
+ {
+  "theme": "World records: big and tall",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "Highest mountain above sea level?",
+    "options": [
+     "Everest",
+     "K2",
+     "Denali"
+    ],
+    "answer": 0,
+    "fact": "Its peak is over five miles high.",
+    "answer_say": "Mount Everest"
+   },
+   {
+    "level": "easy",
+    "q": "Which bird is the tallest?",
+    "options": [
+     "Eagle",
+     "Ostrich",
+     "Flamingo"
+    ],
+    "answer": 1,
+    "fact": "Ostriches can stand about nine feet tall.",
+    "answer_say": "the ostrich"
+   },
+   {
+    "level": "medium",
+    "q": "Which country is the largest by area?",
+    "options": [
+     "Canada",
+     "Russia",
+     "China"
+    ],
+    "answer": 1,
+    "fact": "It spans eleven time zones.",
+    "answer_say": "Russia"
+   },
+   {
+    "level": "medium",
+    "q": "Which is the largest island?",
+    "options": [
+     "Greenland",
+     "Australia",
+     "Madagascar"
+    ],
+    "answer": 0,
+    "fact": "Most of it is covered by ice.",
+    "answer_say": "Greenland"
+   },
+   {
+    "level": "hard",
+    "q": "Which is the largest Great Lake?",
+    "options": [
+     "Superior",
+     "Erie",
+     "Ontario"
+    ],
+    "answer": 0,
+    "fact": "It is the largest freshwater lake by area.",
+    "answer_say": "Lake Superior"
+   }
+  ]
+ },
+ {
+  "theme": "Dinosaurs: what they ate",
+  "questions": [
+   {
+    "level": "easy",
+    "q": "What did Triceratops eat?",
+    "options": [
+     "Plants",
+     "Fish",
+     "Insects"
+    ],
+    "answer": 0,
+    "fact": "It had a beak for cutting plants.",
+    "answer_say": "plants"
+   },
+   {
+    "level": "easy",
+    "q": "Which dinosaur had back plates?",
+    "options": [
+     "Stegosaurus",
+     "T. rex",
+     "Triceratops"
+    ],
+    "answer": 0,
+    "fact": "Its tail had four sharp spikes.",
+    "answer_say": "Stegosaurus"
+   },
+   {
+    "level": "medium",
+    "q": "What is a plant eater called?",
+    "options": [
+     "Carnivore",
+     "Herbivore",
+     "Omnivore"
+    ],
+    "answer": 1,
+    "fact": "Most giant long necked dinosaurs ate plants.",
+    "answer_say": "a herbivore"
+   },
+   {
+    "level": "medium",
+    "q": "Spinosaurus mostly ate what?",
+    "options": [
+     "Fish",
+     "Leaves",
+     "Insects"
+    ],
+    "answer": 0,
+    "fact": "It likely hunted along rivers.",
+    "answer_say": "fish"
+   },
+   {
+    "level": "hard",
+    "q": "Velociraptor was about the size of a what?",
+    "options": [
+     "Turkey",
+     "Horse",
+     "Bus"
+    ],
+    "answer": 0,
+    "fact": "It also had feathers on its arms.",
+    "answer_say": "a turkey"
+   }
+  ]
  }
 ]
