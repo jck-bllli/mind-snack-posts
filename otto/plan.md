@@ -1,6 +1,6 @@
-# Otto plan, week of 2026-12-21 (@mindsnackhere)
+# Otto plan, week of 2026-12-28 (@mindsnackhere)
 
-Source: otto/report.md (65 posts, median 648 views). Report is identical to last week, so the Monday report job or stats fetch looks stuck. No otto/outliers.md, so no competitor input this week.
+Source: otto/report.md, last committed 2026-12-21 and unchanged since (stats may be stale). No otto/outliers.md, so no competitor input.
 
 ## (a) What won
 - No winner can be named. All 65 posts are still "untagged", so styles cannot be compared.
